@@ -43,7 +43,7 @@
 
 /* 記事本文のリンクの色・下線を枠の中では消す(サイト側の .article-body a に負けないように) */
 .article-body .rsm-paywall a.rsm-plan, .article-body .rsm-paywall a.rsm-plan *,
-.rsm-paywall a.rsm-plan, .rsm-paywall a.rsm-plan * { text-decoration: none !important; border-bottom: 0; }
+.rsm-paywall a.rsm-plan, .rsm-paywall a.rsm-plan * { text-decoration: none !important; }  /* 12/8 border-bottom:0 を外した(枠のボタンの下の線が消えていた) */
 .article-body .rsm-paywall a.rsm-plan, .rsm-paywall a.rsm-plan { color: #222 !important; }
 .rsm-paywall a.rsm-plan .rsm-plan-name { color: #222 !important; }
 .rsm-paywall a.rsm-plan .rsm-plan-note { color: #555 !important; font-weight: 400; }
