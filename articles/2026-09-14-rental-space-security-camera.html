@@ -74,7 +74,13 @@
     }
   },
   "description": "レンタルスペースの防犯カメラを入口に向ける理由と運用手順。microSDの容量、設置場所、告知文、ループ録画、映像を確認するタイミングをまとめました。",
-  "image": "https://rental-space.net/assets/2026_09_14_rental_camera_eyecatch.png"
+  "image": "https://rental-space.net/assets/2026_09_14_rental_camera_eyecatch.png",
+  "isAccessibleForFree": false,
+  "hasPart": {
+    "@type": "WebPageElement",
+    "isAccessibleForFree": false,
+    "cssSelector": ".rsm-paywall"
+  }
 }
 </script>
 <!-- seo-head end -->
@@ -82,6 +88,7 @@
 <link rel="stylesheet" href="/assets/site-footer.css?v=20260919">
 <link rel="stylesheet" href="/assets/site-menu.css?v=20260930a">
 <link rel="stylesheet" href="/assets/link-card.css?v=20261005">
+<link rel="stylesheet" href="/assets/members/paywall.css">
 </head>
 <body class="article-page">
 <!-- site-menu start -->
@@ -98,6 +105,7 @@
 <!-- breadcrumb end -->
 <header class="article-header"><span class="category-badge">副業① レンタルスペース</span><h1>【レンスペ経営】防犯カメラ 運用マニュアル</h1><time datetime="2026-09-14">2026.09.14</time></header>
         <div class="article-body">
+<div class="rsm-fade">
 <div class="article-image"><img alt="【レンスペ経営】防犯カメラ 運用マニュアル" fetchpriority="high" height="1024" src="../assets/2026_09_14_rental_camera_eyecatch.png" width="1536"/></div>
 <p>多くのレンタルスペースは、部屋全体が映る位置に防犯カメラを付けています。<br/>
 でも、ぼくは入口に向けています。</p>
@@ -111,117 +119,38 @@
 ・トラブルのときに、カメラ越しに話すこと(電話が繋がらない場合)</p>
 <p>目的が決まれば、付ける場所も、見るタイミングも決まります。</p>
 <hr/>
-<h2>2. カメラとmicroSDをそろえる</h2>
-<div class="article-image"><img alt="2. カメラとmicroSDをそろえる" height="1024" loading="lazy" src="../assets/2026_09_14_rental_camera_capacity.png" width="1536"/></div>
-<p>カメラは、TP-LinkのTapo C200を使っています。<br/>
-4,000円弱で、双方向で話せて、スマホから映像を見られます。</p>
-<p>▼Tapo C200<br/>
-<a href="https://link.amazon/B0gEfYnbP">https://link.amazon/B0gEfYnbP</a></p>
-<p>録画は、カメラに入れるmicroSDカードです。<br/>
-容量で迷う人が多いので、TP-Linkの公式の目安を書いておきます(フルHD・24時間録画)。</p>
-<div class="article-table"><table>
-<thead>
-<tr>
-<th>microSDの容量</th>
-<th style="text-align: right;">さかのぼれる日数</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>32GB</td>
-<td style="text-align: right;">約4日</td>
-</tr>
-<tr>
-<td>64GB</td>
-<td style="text-align: right;">約8日</td>
-</tr>
-<tr>
-<td>128GB</td>
-<td style="text-align: right;">約16日</td>
-</tr>
-<tr>
-<td>256GB</td>
-<td style="text-align: right;">約32日</td>
-</tr>
-</tbody>
-</table></div>
-<p>ぼくは128GBを使っています。<br/>
-汚れや破損に気づくのは、次の清掃や次の利用のときが多いもの。<br/>
-2週間ほどさかのぼれれば安心です。</p>
-<p>▼ぼくが使っているmicroSD<br/>
-<a href="https://link.amazon/B0952je7K">https://link.amazon/B0952je7K</a></p>
-<p>これは、ふつうのタイプです。<br/>
-TP-Linkは、24時間の録画はカードが傷みやすいので、見守りカメラには「高耐久」タイプをすすめています。<br/>
-これから買うなら、高耐久も候補に入れてください。</p>
-<hr/>
-<h2>3. 付ける場所: 部屋全体ではなく、入口</h2>
-<div class="article-image"><img alt="3. 付ける場所: 部屋全体ではなく、入口" height="1024" loading="lazy" src="../assets/2026_09_14_rental_camera_placement.png" width="1536"/></div>
-<p>部屋全体を映す店が多い中で、ぼくは入口に向けます。</p>
-<p>目的が「入退室の管理」と「トラブルのときの声かけ」なら、入口が映っていれば足ります。<br/>
-誰が、いつ入って、いつ出たかが分かるからです。</p>
-<p>室内に向けるのは、入口向きに付けられる場所が、どうしてもないときだけ。<br/>
-室内を映さないのは、プライバシーのためです。<br/>
-自分がお客さんだったら、ずっと見られているみたいで嫌だからです。</p>
-<p>室内のカメラを止められる「カメラOFFオプション」を用意している店も多いです。<br/>
-とくに小さなパーティースペースで。<br/>
-ぼくは、やったことがありません。<br/>
-そもそも室内に向けていないからです。</p>
-<p>「室内にカメラが向いていない」こと自体が、選ばれる理由になると思っています。</p>
-<p>そして、トイレ・更衣室・シャワー室は、絶対に映しません。<br/>
-服を脱ぐ場所をのぞき見たり、撮ったりすれば、法律で罰せられることがあります。<br/>
-スペースマーケットの公式マガジンも、これらの場所への設置を「絶対に禁止」としています。</p>
-<hr/>
-<h2>4. 触られないように付ける</h2>
-<p>オーナー仲間の悩みでいちばん多いのが、「隠された」「電源を抜かれた」「向きを変えられた」です。<br/>
-ぼくの答えは、そもそも触れない場所に付けること。</p>
-<p>・天井に付ける<br/>
-・プラグは、壁と同じ色のビニールテープで固定する</p>
-<p>止まったときに遠隔で電源を入れ直せるよう、スマートプラグにつなぐオーナーもいます。</p>
-<hr/>
-<h2>5. 告知する: ポータルと、カメラの横</h2>
-<div class="article-image"><img alt="5. 告知する: ポータルと、カメラの横" height="1024" loading="lazy" src="../assets/2026_09_14_rental_camera_notice.png" width="1536"/></div>
-<p>告知は、2か所に同じ1文を書いています。<br/>
-ポータルサイトの説明と、室内のカメラの横です。</p>
-<p>「防犯カメラは、トラブルの際や入退室の管理にのみ確認しています。ごゆっくりおくつろぎください。」</p>
-<p>室内のカメラを予約ページに書き忘れて、「盗撮だ」と責められた例もあります。<br/>
-カメラの横に貼る掲示物のひな形は、教科書の付録にも入れています。</p>
-<p>告知の義務は、個人情報保護委員会のQ&amp;Aでは、こう書かれています。</p>
-<p>・防犯のためと見て分かるなら、目的の通知や公表はいらない<br/>
-・撮られていると気づけない付け方なら、「防犯カメラ作動中」の掲示などで、気づけるようにしないといけない<br/>
-・見てカメラと分かる場合でも、掲示するのが望ましい</p>
-<p>見える場所に付けて、掲示と予約ページで知らせる。<br/>
-これがいちばん安全です。</p>
-<hr/>
-<h2>6. 録画の設定</h2>
-<p>カメラのアプリで、「ループ録画」をオンにします。<br/>
-microSDがいっぱいになったら、古い映像から上書きされます。</p>
-<p>個人情報保護委員会も、保存する期間を決めて、いらなくなったら消すようにすすめています。<br/>
-128GBなら、約16日で古い映像から入れ替わっていきます。</p>
-<p>映像を見られる人も、しぼっておくのが安全です。<br/>
-アプリのパスワードを守って、見られる人を限っておきます。</p>
-<hr/>
-<h2>7. 見るのは、入退室とトラブルのときだけ</h2>
-<p>ふだんは、映像を見ません。<br/>
-告知の1文に書いたとおり、見るのは入退室の確認と、トラブルのときだけです。</p>
-<p>たとえば、時間を過ぎても出てこないお客さんがいたら、まず電話。<br/>
-出なければ、カメラのスピーカーから「お時間です」と声をかけます。</p>
-<p>個人情報保護法とは別に、肖像権やプライバシーの問題もあります。<br/>
-裁判では、撮る場所・目的・付け方・必要性などを合わせて判断されます。<br/>
-目的をしぼって、見る場面もしぼる。<br/>
-入口に向けるやり方は、この考え方とも合っています。</p>
-<p>※法律の話は一般的な内容です。個別のトラブルは弁護士に相談してください。</p>
-<hr/>
-<h2>まとめ: 防犯カメラの運用チェックリスト</h2>
-<div class="article-image"><img alt="まとめ: 防犯カメラの運用チェックリスト" height="1024" loading="lazy" src="../assets/2026_09_14_rental_camera_checklist.png" width="1536"/></div>
-<p>□ 目的は、入退室の管理とトラブルのときの声かけ<br/>
-□ カメラは入口に向ける。室内は、付ける場所がないときだけ<br/>
-□ トイレ・更衣室・シャワー室は、絶対に映さない<br/>
-□ 天井に付けて、プラグはテープで固定する<br/>
-□ ポータルとカメラの横に、見る目的を1文で告知する<br/>
-□ microSDは128GBで約16日分。ループ録画はオン<br/>
-□ 見るのは、入退室とトラブルのときだけ</p>
-<p>あなたのお店のカメラは、どこを向いていますか?</p>
-<hr/>
+</div>
+<!-- rsm-paywall start -->
+<section class="rsm-paywall" data-slug="2026-09-14-rental-space-security-camera" data-price="300" aria-label="続きは会員限定">
+  <div class="rsm-head">
+    <img src="/assets/duo_tarenagashi.png" alt="きくりん" width="64" height="64" loading="lazy">
+    <div><span class="rsm-kicker">会員限定</span><p class="rsm-title">この続きは、会員になると読めます</p></div>
+  </div>
+  <div class="rsm-toc"><div class="rsm-toc-label">この先の内容</div><ol><li>2. カメラとmicroSDをそろえる</li><li>3. 付ける場所: 部屋全体ではなく、入口</li><li>4. 触られないように付ける</li><li>5. 告知する: ポータルと、カメラの横</li><li>6. 録画の設定</li><li>7. 見るのは、入退室とトラブルのときだけ</li><li>まとめ: 防犯カメラの運用チェックリスト</li></ol></div>
+  <div class="rsm-plans">
+    <a class="rsm-plan is-main" data-plan="monthly" href="/members/">
+      <span class="rsm-badge">いちばん人気</span>
+      <div class="rsm-plan-row"><span class="rsm-plan-name">月額プラン</span><span class="rsm-price">980円<small>/月</small></span></div>
+      <p class="rsm-plan-note">レンタルスペースの記事が、ぜんぶ読めます。新しい記事も毎週ふえます。</p>
+      <span class="rsm-cta">月額プランで続きを読む</span>
+    </a>
+    <div class="rsm-sub2">
+      <a class="rsm-plan" data-plan="yearly" href="/members/">
+        <div class="rsm-plan-row"><span class="rsm-plan-name">年額プラン</span><span class="rsm-price">9,800円<small>/年</small></span></div>
+        <p class="rsm-plan-note">2か月分おトク。ぜんぶ読めます。</p>
+        <span class="rsm-cta">年額で読む</span>
+      </a>
+      <a class="rsm-plan" data-plan="article" href="/members/">
+        <div class="rsm-plan-row"><span class="rsm-plan-name">この記事だけ</span><span class="rsm-price">300円</span></div>
+        <p class="rsm-plan-note">この1本だけ、ずっと読めます。</p>
+        <span class="rsm-cta">この記事を買う</span>
+      </a>
+    </div>
+  </div>
+  <p class="rsm-login">会員の方は <a data-rsm-login href="/members/">ログイン</a></p>
+  <p class="rsm-foot">月額・年額は自動で更新されます。解約はいつでも会員ページからできます。<br>お支払いはクレジットカード(Stripe)。<a href="/kyokasho/tokushoho.html#articles">特定商取引法にもとづく表記</a></p>
+</section>
+<!-- rsm-paywall end -->
 <p>▼もう1つの副業、AI社員だけのeBay輸出店の実録🐹</p>
 <div class="link-card-wrap"><a class="link-card" href="https://note.com/cham_ebay"><span class="lc-body"><span class="lc-title">チャム🐹 AI社員とebay無在庫の店長｜note</span><span class="lc-desc">ebay無在庫店の店長チャム🐹 社員はほぼAI、人間は梱包発送さんだけ。1ヶ月目+104,286円、2ヶ月目+131,283円。過去MAX200万に再挑戦。 中…</span><span class="lc-site">note.com</span></span><span class="lc-thumb"><img src="https://assets.st-note.com/production/uploads/images/303887425/76bdc39897e447dcf6e495f5de2e5a1a.png?fit=bounds&amp;format=jpeg&amp;height=1024&amp;quality=85&amp;width=1024" alt="" loading="lazy"></span></a></div>
 <p>▼ブログ(レンスペ×eBay、全記事まとめ)</p>
@@ -254,5 +183,7 @@ microSDがいっぱいになったら、古い映像から上書きされます�
 </footer>
     <script src="../script.js"></script><script src="../track.js"></script>
 <script src="/assets/renspe-game-promo-v1.js" defer></script>
+<script src="/assets/members/config.js" defer></script>
+<script src="/assets/members/paywall.js" defer></script>
 </body>
 </html>

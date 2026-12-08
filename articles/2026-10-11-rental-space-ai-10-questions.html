@@ -70,12 +70,19 @@
     }
   },
   "description": "レンタルスペースを始める前に、何から調べればいいか。累計23店舗を出してきたぼくが、出店前にAIに聞いていることを10の質問にまとめました。駅・ジャンル・近くの店の価格・黒字に必要な時間・契約のお金・大家さんの心配・内見のリスト・規約まで、コピーしてそのまま使える質問文つき。",
-  "image": "https://rental-space.net/assets/2026_10_11_rental_ai10q_hero.png"
+  "image": "https://rental-space.net/assets/2026_10_11_rental_ai10q_hero.png",
+  "isAccessibleForFree": false,
+  "hasPart": {
+    "@type": "WebPageElement",
+    "isAccessibleForFree": false,
+    "cssSelector": ".rsm-paywall"
+  }
 }
 </script>
 <!-- seo-head end -->
 <link rel="stylesheet" href="/assets/site-menu.css?v=20260930a">
 <link rel="stylesheet" href="/assets/link-card.css?v=20261005">
+<link rel="stylesheet" href="/assets/members/paywall.css">
 </head>
 <body class="article-page">
 <!-- site-menu start -->
@@ -88,6 +95,7 @@
 <!-- breadcrumb end -->
 <header class="article-header"><span class="category-badge">副業① レンタルスペース</span><h1>レンタルスペースを始める前に、AIに聞く10の質問</h1><time datetime="2026-10-11">2026.10.11</time></header>
 <div class="article-body">
+<div class="rsm-fade">
 <div class="article-image"><img alt="レンタルスペースを始める前に、AIに聞く10の質問" class="eyecatch-img" decoding="async" fetchpriority="high" height="1024" src="../assets/2026_10_11_rental_ai10q_hero.png" style="display:block;width:100%;height:auto" width="1536"/></div>
 <p>レンタルスペースを始めたい。</p>
 <p>でも、何から調べればいいのか分からない。</p>
@@ -107,212 +115,38 @@
 <p>この記事の10の質問は、その「調べる・比べる」の入口です。</p>
 <p>※AIの答えは、まちがえることがあります。この記事の質問を使っても、同じ結果になることを約束するものではありません。</p>
 <hr/>
-<h2>10の質問(先に一覧)</h2>
-<div class="article-image"><a href="../assets/2026_10_11_rental_ai10q_fig.webp"><img alt="10の質問は3つの段階" decoding="async" height="864" loading="lazy" src="../assets/2026_10_11_rental_ai10q_fig.webp" style="display:block;width:100%;height:auto" width="1536"/></a></div>
-<ol>
-<li>自分の条件で、どんな始め方ができる?</li>
-<li>この駅には、どんな人が住んでいる?</li>
-<li>この駅で足りていないジャンルは?</li>
-<li>近くのレンタルスペースは、いくらで貸している?</li>
-<li>1日に何時間埋まれば黒字?</li>
-<li>契約するとき、最初にいくらかかる?</li>
-<li>この物件で、気をつけることは?</li>
-<li>大家さんは、何を心配する?</li>
-<li>内見で、何を確かめればいい?</li>
-<li>予約サイトの規約で、気をつけることは?</li>
-</ol>
-<p>①〜④で「自分と場所」、⑤⑥で「お金」、⑦〜⑩で「物件と契約」を決めていきます。</p>
-<p>使うAIは、ChatGPTやClaudeなど、ふだん使っているものでかまいません。</p>
-<p>②〜④は、ネットを調べられる設定にしておくと、答えが具体的になります。</p>
-<hr/>
-<h2>質問1 自分の条件で、どんな始め方ができる?</h2>
-<p>最初に聞くのは、場所でも物件でもなく、<strong>あなた自身のこと</strong>です。</p>
-<p>使えるお金と時間で、できる形が変わるからです。</p>
-<blockquote class="prompt"><p>わたしはレンタルスペース(時間で貸す部屋)を始めたいです。<br>
-・いまの仕事:【会社員・平日9〜18時】<br>
-・最初に使えるお金:【100万円】<br>
-・月にかけられる時間:【10時間】<br>
-・住んでいる場所:【東京都の西のほう】<br>
-この条件で始められるレンタルスペースの形を3つ出してください。<br>
-それぞれ、初期費用の目安・向いているジャンル・注意点を表にしてください。</p></blockquote>
-<p>ここで「無理そう」と思っても、大丈夫です。</p>
-<p>条件を少し変えて、もう一度聞けばいいだけです。</p>
-<p>例えば、ぼくの1号店は、初期費用が約90万円でした。</p>
-<p>7ヶ月で取りもどして、5年たったいまも利益が出ています。</p>
-<hr/>
-<h2>質問2 この駅には、どんな人が住んでいる?</h2>
-<p>レンタルスペースは、<strong>駅選びで半分決まります</strong>。</p>
-<p>見るのは、駅の大きさより、どんな人が暮らしているかです。</p>
-<blockquote class="prompt"><p>【◯◯駅】の周りについて教えてください。<br>
-・住宅地か、繁華街か、オフィス街か<br>
-・平日の昼間に駅の周りにいるのは、どんな人か<br>
-・1日に乗り降りする人の数(出典も書いてください)<br>
-・近くにある学校・教室・スポーツ施設<br>
-最後に、時間貸しの部屋を使いそうな人を3タイプあげてください。</p></blockquote>
-<p>例えば、ぼくのダンスのレンタルスタジオ。</p>
-<p>平日の昼に使ってくれるのは、主婦の方と、ヨガやダンスの先生です。</p>
-<p>その方たちが暮らしているのは、繁華街ではなく住宅地の駅でした。</p>
-<hr/>
-<h2>質問3 この駅で足りていないジャンルは?</h2>
-<p>レンタルスペースには、いくつかジャンルがあります。</p>
-<p>会議室、撮影スタジオ、パーティースペース、ダンスのレンタルスタジオなどです。</p>
-<p>その駅で、どれが足りていないかを聞きます。</p>
-<blockquote class="prompt"><p>【◯◯駅】の周りで、次の4つのジャンルのレンタルスペースを比べてください。<br>
-会議室/撮影スタジオ/パーティースペース/ダンス・ヨガのレンタルスタジオ<br>
-・質問2で出た「住んでいる人」に合うのはどれか<br>
-・すでに多そうなもの、少なそうなもの<br>
-・平日の昼と、夜・土日で、どちらが埋まりやすいか<br>
-おすすめの順に、理由をつけて書いてください。</p></blockquote>
-<p>ぼくがいちばん多く出しているのは、ダンスのレンタルスタジオです(11店舗)。</p>
-<p>鏡のある部屋がほしい人は、ダンサーだけではありません。</p>
-<p>ぼくの店の予約の約7割はダンス、残りの3割はヨガ・トレーニング・お芝居などでした。</p>
-<hr/>
-<h2>質問4 近くのレンタルスペースは、いくらで貸している?</h2>
-<p>近くの店の価格は、あなたの店の価格を決める材料になります。</p>
-<blockquote class="prompt"><p>【◯◯駅】から歩いて10分以内にある、【ダンス】のレンタルスペースを探してください。<br>
-店ごとに、次の項目を表にしてください。<br>
-・駅から歩いて何分か<br>
-・広さ<br>
-・1時間の価格(平日と土日)<br>
-・鏡・音響など、ついている設備<br>
-・情報の出どころ(URL)</p></blockquote>
-<p>表ができたら、気になる店を1つ選んでください。</p>
-<p>そして、<strong>お客さんとして実際に使ってみる</strong>。</p>
-<p>部屋の広さ、音の響き、まわりの環境。</p>
-<p>ここは、AIでは分かりません。</p>
-<p>ぼくは出店前に、近くのレンタルスタジオを、いまも自分で使いに行っています。</p>
-<hr/>
-<h2>質問5 1日に何時間埋まれば黒字?</h2>
-<p>物件を決めるときに、ぼくが見る数字は1つだけです。</p>
-<p><strong>黒字にするには、1日に何時間埋まればいいか。</strong></p>
-<blockquote class="prompt"><p>レンタルスペースの収支を計算してください。<br>
-・家賃(管理費こみ):【12万円】<br>
-・Wi-Fi・水道光熱費・清掃などの毎月の費用:【3万円】<br>
-・1時間の価格:【1,500円】<br>
-・予約サイトの手数料:【30%】<br>
-「毎月かならず出ていくお金 ÷ 1時間あたりの手取り」で、<br>
-黒字に必要な時間を、月と1日あたりで出してください。<br>
-計算の途中の式も見せてください。</p></blockquote>
-<p>例えば、毎月15万円が出ていく店で、1時間あたりの手取りが900円なら。</p>
-<p>15万円 ÷ 900円で、月に約167時間。</p>
-<p>1日にすると、<strong>5.6時間</strong>です。</p>
-<hr/>
-<h2>質問6 契約するとき、最初にいくらかかる?</h2>
-<p>物件を借りるときは、家賃のほかにまとまったお金が出ていきます。</p>
-<p>敷金・礼金・保証会社のお金・仲介手数料・前家賃などです。</p>
-<blockquote class="prompt"><p>次の物件を借りるとき、契約のときに払うお金の合計を出してください。<br>
-・家賃:【12万円】 管理費:【1万円】<br>
-・敷金:【3か月】 礼金:【1か月】<br>
-・保証会社:【初回 家賃の50%】<br>
-・仲介手数料:【1か月】<br>
-・入居日:【11月15日】(日割りの家賃も入れてください)<br>
-項目ごとの内訳と、ほかにかかりそうなお金(火災保険・鍵の交換など)も書いてください。</p></blockquote>
-<p>ここも、無料のツールにしてあります。</p>
-<div class="article-image"><a href="../assets/2026_10_11_rental_ai10q_startup_cost.webp"><img alt="契約費用かんたん計算の画面(例)" decoding="async" height="1432" loading="lazy" src="../assets/2026_10_11_rental_ai10q_startup_cost.webp" style="display:block;width:100%;height:auto" width="1200"/></a></div><p class="image-caption"><em>契約費用かんたん計算の画面(例として家賃12万円・敷金3か月・礼金1か月・仲介手数料1か月・保証会社0.5か月を入れたところ)</em></p>
-<div class="link-card-wrap"><a class="link-card" href="https://rental-space.net/tools/startup-cost/?utm_source=blog&amp;utm_medium=article&amp;utm_campaign=startup_cost_rental-space-ai-10-questions"><span class="lc-body"><span class="lc-title">レンタルスペース 契約費用かんたん計算｜きくりん</span><span class="lc-desc">家賃と敷礼の月数を入れるだけ。契約のときに出ていくお金が10秒でわかります。</span><span class="lc-site">rental-space.net</span></span></a></div>
-<p>契約のお金に、内装・備品・最初の数か月の家賃を足したものが、最初に用意するお金です。</p>
-<p>開業してすぐは、予約が少ない月もあります。</p>
-<p>最初の3か月ぶんくらいの家賃は、手元に残しておいてください。</p>
-<hr/>
-<h2>質問7 この物件で、気をつけることは?</h2>
-<p>気になる物件が見つかったら、物件の資料をAIに読ませます。</p>
-<p>不動産屋さんがくれる、間取りや条件が1枚にまとまった紙(募集図面)です。</p>
-<blockquote class="prompt"><p>添付した物件の資料を読んで、レンタルスペース【ダンス】に使うときに<br>
-気をつけることを、重要な順に5つあげてください。<br>
-とくに、次の点を見てください。<br>
-・駅から歩いて何分か<br>
-・建物のつくり(木造か、鉄骨か、コンクリートか)<br>
-・何階か、下の階に何が入っているか<br>
-・使い方の決まり(事務所のみ・店舗可・業種相談など)<br>
-・天井の高さ・換気・トイレ<br>
-資料に書いていないことは「不動産屋さんに聞くこと」として分けてください。</p></blockquote>
-<p>ぼくは、駅から歩いて7分以内を基準にしています。</p>
-<p>いまの11店舗は、どれも5分以内です。</p>
-<p>資料の写真に、借りる人の名前など、ほかの人の情報が写っていたら消してから渡してください。</p>
-<hr/>
-<h2>質問8 大家さんは、何を心配する?</h2>
-<p>始める前に、多くの人が止まるのがここです。</p>
-<p>「借りた部屋を時間で貸すのは、又貸しにならないの?」</p>
-<p>ぼくの考えは、こうです。</p>
-<p>大家さんが本当に気にしているのは、言葉の問題より、<strong>実際に起きそうな困りごと</strong>です。</p>
-<p>誰もいない部屋に、知らない人が出入りする。</p>
-<p>音が出る。</p>
-<p>その心配に、先に答えを用意して話しに行きます。</p>
-<blockquote class="prompt"><p>わたしは【◯◯駅】の物件を借りて、【ダンス】のレンタルスペースを始めたいです。<br>
-大家さんや管理会社が心配しそうなことを、5つあげてください。<br>
-それぞれについて、<br>
-・どんな対策をするか(例: 鍵の管理・防犯カメラ・利用のルール・音の対策)<br>
-・大家さんに伝えるときの言い方<br>
-を表にしてください。<br>
-最後に、A4・1枚の説明資料の下書きを作ってください。</p></blockquote>
-<p>AIが作るのは、あくまで下書きです。</p>
-<p>契約のことは、不動産屋さんや専門家に確かめてください。</p>
-<hr/>
-<h2>質問9 内見で、何を確かめればいい?</h2>
-<p>物件探しで、ぼくが自分でやっているのは、<strong>内見に行くことだけ</strong>です。</p>
-<p>ここは、AIにはできません。</p>
-<p>でも、内見で何を見るかのリストは、AIに作ってもらえます。</p>
-<blockquote class="prompt"><p>明日、レンタルスペース【ダンス】にする候補の物件を内見します。<br>
-物件の条件:【駅から5分・地下1階・40平方メートル・鉄骨】<br>
-内見で確かめることを、チェックリストにしてください。<br>
-・音(どう確かめるか、具体的なやり方も)<br>
-・まわりの環境(昼と夜)<br>
-・設備(電気の容量・エアコン・換気・トイレ)<br>
-・不動産屋さんにその場で聞くこと<br>
-スマホで見ながらチェックできるように、短い文で書いてください。</p></blockquote>
-<p>ぼくが内見でいちばん大事にしているのは、<strong>実際に音を出してみること</strong>です。</p>
-<p>どこまで響くか。</p>
-<p>上下左右に、どんなお店や住まいが入っているか。</p>
-<p>これは、行かないと分かりません。</p>
-<hr/>
-<h2>質問10 予約サイトの規約で、気をつけることは?</h2>
-<p>最後は、ルールの確認です。</p>
-<p>レンタルスペースは、予約サイト(部屋を探す人と、貸す人をつなぐサイト)に載せてお客さんを集めます。</p>
-<p>予約サイトごとに、規約がちがいます。</p>
-<blockquote class="prompt"><p>【予約サイトの名前】の、スペースを貸す人向けの規約を読んで、<br>
-次の点を分かりやすくまとめてください。<br>
-・手数料はいくらか<br>
-・禁止されていること(予約サイトの外での直接の取り引きなど)<br>
-・キャンセルや、トラブルのときの決まり<br>
-・ツールやAIでの自動化について、決まりがあるか<br>
-それぞれ、規約のどこに書いてあるか(条の番号や見出し)も書いてください。</p></blockquote>
-<p>条の番号まで書かせるのは、<strong>原文を自分で確かめるため</strong>です。</p>
-<p>AIのまとめだけで判断しないでください。</p>
-<p>物件サイトや予約サイトには、それぞれ利用規約があります。</p>
-<p>AIやツールを使うかどうか、どこまで任せるかは、規約を確認したうえで自己責任でお願いします。</p>
-<hr/>
-<h2>AIに聞くときの3つのコツ</h2>
-<p>10の質問を使うときに、気をつけてほしいことが3つあります。</p>
-<ol>
-<li><strong>条件をくわしく書く</strong>: 【 】の中が具体的なほど、答えも具体的になります</li>
-<li><strong>数字は、元の資料で確かめる</strong>: 乗り降りの人数・価格・規約は、AIに出どころを書かせて、自分で開いて確かめます</li>
-<li><strong>他人の情報は渡さない</strong>: 物件の資料や画面に写った名前・電話番号は、消してから渡します</li>
-</ol>
-<p>AIは、まちがえます。</p>
-<p>でも、出どころを書かせて確かめれば、調べものの時間は大きく減ります。</p>
-<hr/>
-<h2>まとめ</h2>
-<p>レンタルスペースを始める前のAIの使い方は、この3つです。</p>
-<ol>
-<li><strong>自分と場所を決める</strong>: 自分の条件・駅に住む人・足りないジャンル・近くの店の価格(質問1〜4)</li>
-<li><strong>お金を出す</strong>: 黒字に必要な時間と、最初にかかるお金(質問5・6)</li>
-<li><strong>物件と契約を確かめる</strong>: 物件の注意点・大家さんの心配・内見のリスト・規約(質問7〜10)</li>
-</ol>
-<p>調べるのはAI。</p>
-<p>比べるのもAI。</p>
-<p><strong>決めるのは、自分。</strong></p>
-<p>まずは、質問1をコピーして、あなたの条件で聞いてみてください。</p>
-<p>AIは、どんな始め方を出してきましたか?</p>
-<hr/>
-<p>10の質問の先(駅と物件の選び方・集客・運営をAIに任せる方法)は、教科書に1冊でまとめました。</p>
-<p>レンタルスペース経営の教科書</p>
-<div class="link-card-wrap"><a class="link-card" href="https://rental-space.net/kyokasho/?utm_source=blog&amp;utm_medium=article&amp;utm_campaign=rental_rental-space-ai-10-questions"><span class="lc-body"><span class="lc-title">レンタルスペース経営の教科書【完全バイブル】</span><span class="lc-desc">物件選び・収支の計算・開業・運営・拡大まで。累計23店舗の経験をまとめた全9部と付録15点のWeb教材。第0部を登録なしで全文読めます。</span><span class="lc-site">rental-space.net</span></span><span class="lc-thumb"><img src="/kyokasho/img/free-20260929/cover_v3.png" alt="" loading="lazy"></span></a></div>
-<p>販売価格は3部売れるごとに2,000円ずつ値上がりします（上限あり）。内容・最新価格は販売ページをご確認ください。</p>
-<p>ダンスのレンタルスタジオで始めたい人には、11店舗の実録と物件探しのツールつきの教材があります。<strong>第0部はまるごと無料で読めます。</strong></p>
-<p>📘 『【きくりん式】レンタルスペースは「ダンススタジオ」で稼ぐ！完全ロードマップ』</p>
-<div class="link-card-wrap"><a class="link-card" href="https://rental-space.net/kyokasho/dance/?utm_source=blog&amp;utm_medium=article&amp;utm_campaign=dance_rental-space-ai-10-questions"><span class="lc-body"><span class="lc-title">【きくりん式】レンタルスペースは「ダンススタジオ」で稼ぐ！完全ロードマップ</span><span class="lc-desc">住宅地の駅で、教室の定期利用を集めるダンススタジオの開業・運営。累計11店舗の実録をまとめた教材の第0部を無料で全文公開。第1〜9部と付録10点は購入後に読めま…</span><span class="lc-site">rental-space.net</span></span><span class="lc-thumb"><img src="/kyokasho/dance/img/cover.png" alt="" loading="lazy"></span></a></div>
-<p>販売価格は3部売れるごとに3,000円ずつ値上がりします（上限あり）。内容・最新価格は販売ページをご確認ください。</p>
-<hr/>
+</div>
+<!-- rsm-paywall start -->
+<section class="rsm-paywall" data-slug="2026-10-11-rental-space-ai-10-questions" data-price="300" aria-label="続きは会員限定">
+  <div class="rsm-head">
+    <img src="/assets/duo_tarenagashi.png" alt="きくりん" width="64" height="64" loading="lazy">
+    <div><span class="rsm-kicker">会員限定</span><p class="rsm-title">この続きは、会員になると読めます</p></div>
+  </div>
+  <div class="rsm-toc"><div class="rsm-toc-label">この先の内容</div><ol><li>10の質問(先に一覧)</li><li>質問1 自分の条件で、どんな始め方ができる?</li><li>質問2 この駅には、どんな人が住んでいる?</li><li>質問3 この駅で足りていないジャンルは?</li><li>質問4 近くのレンタルスペースは、いくらで貸している?</li><li>質問5 1日に何時間埋まれば黒字?</li><li>質問6 契約するとき、最初にいくらかかる?</li><li>質問7 この物件で、気をつけることは?</li><li>質問8 大家さんは、何を心配する?</li><li>質問9 内見で、何を確かめればいい?</li><li>質問10 予約サイトの規約で、気をつけることは?</li><li>AIに聞くときの3つのコツ</li></ol></div>
+  <div class="rsm-plans">
+    <a class="rsm-plan is-main" data-plan="monthly" href="/members/">
+      <span class="rsm-badge">いちばん人気</span>
+      <div class="rsm-plan-row"><span class="rsm-plan-name">月額プラン</span><span class="rsm-price">980円<small>/月</small></span></div>
+      <p class="rsm-plan-note">レンタルスペースの記事が、ぜんぶ読めます。新しい記事も毎週ふえます。</p>
+      <span class="rsm-cta">月額プランで続きを読む</span>
+    </a>
+    <div class="rsm-sub2">
+      <a class="rsm-plan" data-plan="yearly" href="/members/">
+        <div class="rsm-plan-row"><span class="rsm-plan-name">年額プラン</span><span class="rsm-price">9,800円<small>/年</small></span></div>
+        <p class="rsm-plan-note">2か月分おトク。ぜんぶ読めます。</p>
+        <span class="rsm-cta">年額で読む</span>
+      </a>
+      <a class="rsm-plan" data-plan="article" href="/members/">
+        <div class="rsm-plan-row"><span class="rsm-plan-name">この記事だけ</span><span class="rsm-price">300円</span></div>
+        <p class="rsm-plan-note">この1本だけ、ずっと読めます。</p>
+        <span class="rsm-cta">この記事を買う</span>
+      </a>
+    </div>
+  </div>
+  <p class="rsm-login">会員の方は <a data-rsm-login href="/members/">ログイン</a></p>
+  <p class="rsm-foot">月額・年額は自動で更新されます。解約はいつでも会員ページからできます。<br>お支払いはクレジットカード(Stripe)。<a href="/kyokasho/tokushoho.html#articles">特定商取引法にもとづく表記</a></p>
+</section>
+<!-- rsm-paywall end -->
 <p>▼もう1つの副業、AI社員だけのeBay輸出店の実録🐹</p>
 <div class="link-card-wrap"><a class="link-card" href="https://note.com/cham_ebay"><span class="lc-body"><span class="lc-title">チャム🐹 AI社員とebay無在庫の店長｜note</span><span class="lc-desc">ebay無在庫店の店長チャム🐹 社員はほぼAI、人間は梱包発送さんだけ。1ヶ月目+104,286円、2ヶ月目+131,283円。過去MAX200万に再挑戦。 中…</span><span class="lc-site">note.com</span></span><span class="lc-thumb"><img src="https://assets.st-note.com/production/uploads/images/303887425/76bdc39897e447dcf6e495f5de2e5a1a.png?fit=bounds&amp;format=jpeg&amp;height=1024&amp;quality=85&amp;width=1024" alt="" loading="lazy"></span></a></div>
 <p>▼ブログ(レンスペ×eBay、全記事まとめ)</p>
@@ -350,5 +184,7 @@
 </footer>
 <script src="../script.js"></script><script src="../track.js"></script>
 <script src="/assets/renspe-game-promo-v1.js" defer></script>
+<script src="/assets/members/config.js" defer></script>
+<script src="/assets/members/paywall.js" defer></script>
 </body>
 </html>

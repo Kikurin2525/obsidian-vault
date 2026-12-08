@@ -1,0 +1,58 @@
+/* レンスペ記事の「続きは会員限定」(2026-12-08)。サイトの色(オレンジ #f57c00)と Noto Sans JP にそろえる */
+.rsm-fade { position: relative; }
+.rsm-fade::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 140px; background: linear-gradient(rgba(255,255,255,0), #fff 85%); pointer-events: none; }
+
+.rsm-paywall { margin: 8px 0 40px; border: 2px solid #ffcc80; border-radius: 18px; background: #fffaf3; padding: 28px 22px 22px; font-family: 'Noto Sans JP', sans-serif; color: #222; box-shadow: 0 6px 20px rgba(245,124,0,.08); }
+.rsm-paywall[hidden] { display: none; }
+.rsm-head { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+.rsm-head img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; background: #fff; border: 2px solid #ffe0b2; flex: none; }
+.rsm-kicker { display: inline-block; font-size: .78rem; font-weight: 700; letter-spacing: .06em; color: #e65100; background: #fff3e0; border-radius: 999px; padding: 3px 12px; margin-bottom: 6px; }
+.rsm-title { margin: 0; font-size: 1.25rem; line-height: 1.5; font-weight: 900; }
+
+.rsm-toc { background: #fff; border: 1px solid #f3e3cf; border-radius: 12px; padding: 14px 16px; margin: 0 0 20px; }
+.rsm-toc-label { font-size: .82rem; font-weight: 700; color: #8d6e63; margin-bottom: 8px; }
+.rsm-toc ol { margin: 0; padding: 0; list-style: none; counter-reset: rsm; }
+.rsm-toc li { counter-increment: rsm; position: relative; padding: 7px 0 7px 30px; border-top: 1px dashed #f0e0cc; font-size: .95rem; line-height: 1.5; }
+.rsm-toc li:first-child { border-top: 0; }
+.rsm-toc li::before { content: counter(rsm); position: absolute; left: 0; top: 8px; width: 20px; height: 20px; border-radius: 50%; background: #ffe0b2; color: #e65100; font-size: .75rem; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.rsm-toc li::after { content: "🔒"; position: absolute; right: 0; top: 7px; font-size: .8rem; opacity: .55; }
+.rsm-toc li { padding-right: 24px; }
+
+.rsm-plans { display: grid; gap: 12px; }
+.rsm-plan { display: block; text-decoration: none; color: inherit; border-radius: 14px; border: 2px solid #eee; background: #fff; padding: 16px 18px; transition: transform .12s ease, box-shadow .12s ease, border-color .12s ease; }
+.rsm-plan:hover { transform: translateY(-1px); box-shadow: 0 6px 16px rgba(0,0,0,.07); border-color: #ffb74d; }
+.rsm-plan.is-main { border-color: #f57c00; background: linear-gradient(180deg, #fff 0%, #fff8ef 100%); position: relative; }
+.rsm-badge { position: absolute; top: -11px; left: 16px; background: #f57c00; color: #fff; font-size: .75rem; font-weight: 700; border-radius: 999px; padding: 2px 12px; }
+.rsm-plan-row { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.rsm-plan-name { font-weight: 900; font-size: 1.02rem; }
+.rsm-price { font-family: 'Inter', 'Noto Sans JP', sans-serif; font-weight: 800; font-size: 1.5rem; color: #e65100; white-space: nowrap; }
+.rsm-price small { font-size: .85rem; font-weight: 700; color: #6d4c41; margin-left: 2px; }
+.rsm-plan-note { margin: 4px 0 0; font-size: .88rem; color: #555; line-height: 1.6; }
+.rsm-cta { display: block; margin-top: 12px; text-align: center; background: #f57c00; color: #fff; font-weight: 900; border-radius: 999px; padding: 12px 16px; font-size: 1rem; }
+.rsm-plan:not(.is-main) .rsm-cta { background: #fff; color: #e65100; border: 2px solid #f57c00; padding: 10px 16px; }
+.rsm-sub2 { display: grid; gap: 12px; grid-template-columns: 1fr 1fr; }
+@media (max-width: 520px) { .rsm-sub2 { grid-template-columns: 1fr; } .rsm-paywall { padding: 24px 16px 18px; } .rsm-title { font-size: 1.1rem; } }
+
+.rsm-foot { margin-top: 16px; text-align: center; font-size: .82rem; color: #6d6d6d; line-height: 1.8; }
+.rsm-foot a { color: #075bc8; font-weight: 700; }
+.rsm-login { margin-top: 14px; text-align: center; font-size: .95rem; }
+.rsm-login a { color: #e65100; font-weight: 900; text-decoration: underline; text-underline-offset: 3px; }
+
+.rsm-unlocked-note { margin: 18px 0; padding: 10px 14px; border-radius: 10px; background: #e8f5e9; color: #2e7d32; font-size: .88rem; font-family: 'Noto Sans JP', sans-serif; }
+.rsm-loading { margin: 18px 0 30px; text-align: center; color: #999; font-size: .9rem; }
+
+/* 記事本文のリンクの色・下線を枠の中では消す(サイト側の .article-body a に負けないように) */
+.article-body .rsm-paywall a.rsm-plan, .article-body .rsm-paywall a.rsm-plan *,
+.rsm-paywall a.rsm-plan, .rsm-paywall a.rsm-plan * { text-decoration: none !important; border-bottom: 0; }
+.article-body .rsm-paywall a.rsm-plan, .rsm-paywall a.rsm-plan { color: #222 !important; }
+.rsm-paywall a.rsm-plan .rsm-plan-name { color: #222 !important; }
+.rsm-paywall a.rsm-plan .rsm-plan-note { color: #555 !important; font-weight: 400; }
+.rsm-paywall a.rsm-plan .rsm-price { color: #e65100 !important; }
+.rsm-paywall a.rsm-plan.is-main .rsm-cta { color: #fff !important; }
+.rsm-paywall a.rsm-plan:not(.is-main) .rsm-cta { color: #e65100 !important; }
+.rsm-paywall a.rsm-plan .rsm-badge { color: #fff !important; }
+
+/* 2026-12-08 サイト本体の箇条書き(.single-article .article-body ol/li)に負けないように強めに指定 */
+.single-article .article-body .rsm-toc ol { margin: 0; padding: 0; list-style: none; }
+.single-article .article-body .rsm-toc li { margin: 0; padding: 7px 24px 7px 30px; line-height: 1.5; list-style: none; }
+.single-article .article-body .rsm-toc li::marker { content: none; }

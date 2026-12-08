@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>会員ページ - きくりんのノウハウ垂れ流し</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@700;800&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/assets/members/paywall.css">
+<style>
+  .mp { max-width: 640px; margin: 0 auto; padding: 28px 16px 60px; font-family: 'Noto Sans JP', sans-serif; color: #222; }
+  .mp-top { display: flex; align-items: center; gap: 12px; margin-bottom: 22px; }
+  .mp-top img { width: 52px; height: 52px; border-radius: 50%; border: 2px solid #ffe0b2; background: #fff; object-fit: cover; }
+  .mp-top a { color: inherit; text-decoration: none; font-weight: 900; font-size: 1.05rem; line-height: 1.4; }
+  .mp-card { background: #fff; border: 1px solid #f0e2d0; border-radius: 16px; padding: 22px 20px; box-shadow: 0 4px 14px rgba(0,0,0,.04); margin-bottom: 16px; }
+  .mp-card h1 { font-size: 1.3rem; margin: 0 0 10px; line-height: 1.5; }
+  .mp-card h2 { font-size: 1.05rem; margin: 0 0 10px; }
+  .mp-card p { margin: 0 0 10px; line-height: 1.8; font-size: .95rem; }
+  .mp-input { width: 100%; box-sizing: border-box; font-size: 1rem; padding: 13px 14px; border: 2px solid #e5e5e5; border-radius: 12px; margin: 6px 0 12px; font-family: inherit; }
+  .mp-input:focus { outline: none; border-color: #f57c00; }
+  .mp-btn { display: block; width: 100%; box-sizing: border-box; text-align: center; background: #f57c00; color: #fff; border: 0; border-radius: 999px; padding: 13px 16px; font-size: 1rem; font-weight: 900; font-family: inherit; cursor: pointer; text-decoration: none; }
+  .mp-btn.ghost { background: #fff; color: #e65100; border: 2px solid #f57c00; }
+  .mp-btn[disabled] { opacity: .6; cursor: default; }
+  .mp-msg { margin-top: 10px; font-size: .92rem; line-height: 1.7; }
+  .mp-msg.ok { color: #2e7d32; } .mp-msg.ng { color: #c62828; }
+  .mp-status { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; font-size: .95rem; margin: 6px 0 16px; }
+  .mp-status dt { color: #8d6e63; font-weight: 700; } .mp-status dd { margin: 0; }
+  .mp-pill { display: inline-block; border-radius: 999px; padding: 2px 12px; font-weight: 700; font-size: .85rem; }
+  .mp-pill.on { background: #e8f5e9; color: #2e7d32; } .mp-pill.off { background: #f5f5f5; color: #757575; }
+  .mp-list { margin: 0; padding-left: 1.2em; line-height: 1.9; font-size: .95rem; }
+  .mp-list a { color: #075bc8; }
+  .mp-stack { display: grid; gap: 10px; }
+  .mp-spinner { text-align: center; padding: 30px 0; color: #8d6e63; }
+  .mp-small { font-size: .82rem; color: #777; line-height: 1.8; }
+  .mp-small a { color: #075bc8; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="mp">
+  <div class="mp-top"><img src="/assets/duo_tarenagashi.png" alt="きくりん"><a href="/">きくりんのノウハウ垂れ流し<br><span style="font-size:.85rem;color:#e65100">レンタルスペースの記事・会員ページ</span></a></div>
+
+  <!-- 決済のあと・メールのリンクのあと -->
+  <div id="v-wait" class="mp-card" hidden><div class="mp-spinner" id="wait-text">お手続きを確かめています…</div></div>
+
+  <!-- ログイン -->
+  <div id="v-login" class="mp-card" hidden>
+    <h1>ログイン</h1>
+    <p>お申しこみのときのメールアドレスを入れると、ログイン用のリンクが届きます。パスワードはいりません。</p>
+    <form id="login-form">
+      <input class="mp-input" type="email" id="login-email" placeholder="you@example.com" autocomplete="email" required>
+      <button class="mp-btn" type="submit" id="login-btn">ログインのリンクを送る</button>
+    </form>
+    <div class="mp-msg" id="login-msg"></div>
+  </div>
+
+  <!-- まだ会員でない人へ -->
+  <div id="v-join" class="mp-card" hidden>
+    <h2>会員になると</h2>
+    <p>レンタルスペースの記事が、ぜんぶ読めます。物件の探し方、収支の計算、集客、運営まで。新しい記事も毎週ふえます。</p>
+    <div class="mp-stack">
+      <a class="mp-btn" id="join-monthly" href="#">月額プラン 980円/月</a>
+      <a class="mp-btn ghost" id="join-yearly" href="#">年額プラン 9,800円/年(2か月分おトク)</a>
+    </div>
+    <p class="mp-small" style="margin-top:12px">月額・年額は自動で更新されます。解約はいつでもこのページからできます。<a href="/kyokasho/tokushoho.html#articles">特定商取引法にもとづく表記</a></p>
+  </div>
+
+  <!-- 会員の状態 -->
+  <div id="v-me" class="mp-card" hidden>
+    <h1>会員ページ</h1>
+    <dl class="mp-status">
+      <dt>メール</dt><dd id="me-email"></dd>
+      <dt>会員</dt><dd id="me-plan"></dd>
+      <dt id="me-next-l">次の更新</dt><dd id="me-next"></dd>
+    </dl>
+    <div id="me-bought-wrap" hidden><h2>買った記事</h2><ul class="mp-list" id="me-bought"></ul></div>
+    <div class="mp-stack" style="margin-top:16px">
+      <a class="mp-btn" href="/rental-space/">レンタルスペースの記事を読む</a>
+      <a class="mp-btn ghost" id="portal" href="#" target="_blank" rel="noopener">お支払い・解約の手続き</a>
+    </div>
+    <p class="mp-small" style="margin-top:12px">「お支払い・解約の手続き」は決済会社(Stripe)の画面が開きます。お申しこみのメールアドレスを入れると、確認のコードが届きます。<br><a href="#" id="logout">このブラウザからログアウト</a></p>
+  </div>
+</div>
+<script src="/assets/members/config.js"></script>
+<script>
+(function () {
+  var C = window.RSM_CONFIG;
+  var $ = function (id) { return document.getElementById(id); };
+  var show = function (id) { ['v-wait', 'v-login', 'v-join', 'v-me'].forEach(function (v) { $(v).hidden = v !== id && !(id === 'v-login' && v === 'v-join'); }); };
+  var store = function (k, v) { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) {} };
+  var load = function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } };
+  var q = new URLSearchParams(location.search);
+  var h = new URLSearchParams(location.hash.slice(1));
+  var next = q.get('next') || h.get('next') || '';
+  var okSlug = function (s) { return /^[a-z0-9][a-z0-9-]{2,119}$/.test(s || ''); };
+  var goArticle = function (slug) { location.replace('/articles/' + slug + '.html#rsm-continue'); };
+  var post = function (path, body) { return fetch(C.api + path, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) }); };
+
+  var L = C.links || {};
+  var plink = function (base) { if (!base) return '#'; var u = new URL(base); if (okSlug(next)) u.searchParams.set('client_reference_id', next); var e = load('rsm_email'); if (e) u.searchParams.set('prefilled_email', e); return u.toString(); };
+  $('join-monthly').href = plink(L.monthly);
+  $('join-yearly').href = plink(L.yearly);
+  if (C.portal) $('portal').href = C.portal; else $('portal').hidden = true;
+
+  function afterToken(j) {
+    store('rsm_token', j.token); if (j.email) store('rsm_email', j.email);
+    history.replaceState(null, '', '/members/');
+    var slug = j.slug || next;
+    if (okSlug(slug)) return goArticle(slug);
+    showMe();
+  }
+
+  // 1) Stripeの決済のあと(?session_id=cs_...)
+  var sid = q.get('session_id');
+  if (sid) {
+    show('v-wait');
+    var tries = 0;
+    (function poll() {
+      post('/api/claim', { session_id: sid }).then(function (r) { return r.json().then(function (j) { return { s: r.status, j: j }; }); }).then(function (x) {
+        if (x.s === 200) { $('wait-text').textContent = 'ありがとうございます!続きを開いています…'; return afterToken(x.j); }
+        if (x.s === 202 && ++tries < 15) return setTimeout(poll, 2000);
+        $('wait-text').innerHTML = 'お支払いは受けつけました。お手数ですが、下からログインのリンクを受け取ってください。';
+        $('v-login').hidden = false;
+      }).catch(function () { if (++tries < 15) setTimeout(poll, 2000); });
+    })();
+    return;
+  }
+  // 2) メールのログインのリンク(#t=...)
+  if (h.get('t')) {
+    show('v-wait');
+    post('/api/verify', { t: h.get('t') }).then(function (r) { return r.json(); }).then(function (j) {
+      if (j.token) return afterToken(j);
+      $('wait-text').textContent = j.message || 'リンクの期限が切れています。もう一度ログインのリンクを送ってください。';
+      $('v-login').hidden = false;
+    });
+    return;
+  }
+  // 3) ふつうに開いたとき
+  if (load('rsm_token')) showMe(); else show('v-login');
+
+  function showMe() {
+    show('v-wait');
+    fetch(C.api + '/api/me', { headers: { authorization: 'Bearer ' + load('rsm_token') } }).then(function (r) {
+      if (r.status === 401) { store('rsm_token', null); show('v-login'); return null; }
+      return r.json();
+    }).then(function (me) {
+      if (!me) return;
+      show('v-me');
+      $('me-email').textContent = me.email;
+      var planName = me.plan === 'yearly' ? '年額プラン' : (me.plan === 'monthly' ? '月額プラン' : '会員');
+      $('me-plan').innerHTML = me.member ? '<span class="mp-pill on">' + planName + '</span>' : '<span class="mp-pill off">会員ではありません</span>';
+      if (me.member && me.period_end) {
+        var d = new Date(me.period_end * 1000);
+        $('me-next').textContent = d.getFullYear() + '年' + (d.getMonth() + 1) + '月' + d.getDate() + '日' + (me.cancel_at_period_end ? 'で終了(解約の手続きずみ)' : '');
+        $('me-next-l').textContent = me.cancel_at_period_end ? '読める期間' : '次の更新';
+      } else { $('me-next').parentNode && ($('me-next').hidden = true, $('me-next-l').hidden = true); }
+      if ((me.slugs || []).length) {
+        $('me-bought-wrap').hidden = false;
+        $('me-bought').innerHTML = me.slugs.map(function (s) { return '<li><a href="/articles/' + s + '.html">' + s + '</a></li>'; }).join('');
+      }
+      if (!me.member) $('v-join').hidden = false;
+    }).catch(function () { show('v-login'); });
+  }
+
+  $('login-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var email = $('login-email').value.trim();
+    $('login-btn').disabled = true; $('login-msg').className = 'mp-msg'; $('login-msg').textContent = '送っています…';
+    post('/api/login', { email: email, next: okSlug(next) ? next : '' }).then(function (r) { return r.json(); }).then(function (j) {
+      $('login-btn').disabled = false;
+      if (j.error) { $('login-msg').className = 'mp-msg ng'; $('login-msg').textContent = j.error; return; }
+      store('rsm_email', email);
+      $('login-msg').className = 'mp-msg ok'; $('login-msg').textContent = j.message || '送りました。';
+      if (j.dev_link) { $('login-msg').innerHTML += '<br><a href="' + j.dev_link + '">(手元の確認用)リンクを開く</a>'; }
+    }).catch(function () { $('login-btn').disabled = false; $('login-msg').className = 'mp-msg ng'; $('login-msg').textContent = 'うまく送れませんでした。時間をおいて、もう一度お試しください。'; });
+  });
+  $('logout').addEventListener('click', function (e) { e.preventDefault(); store('rsm_token', null); show('v-login'); });
+})();
+</script>
+</body>
+</html>

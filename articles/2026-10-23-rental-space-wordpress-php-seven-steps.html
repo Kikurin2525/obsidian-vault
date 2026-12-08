@@ -70,12 +70,19 @@
     }
   },
   "description": "10月21日、ホームページを動かすPHPに緊急の穴が2つ見つかり、首相のアカウントまで「大至急のお願い」を出しました。WordPressで作ったレンタルスペースのHPも対象です。すぐにやること7つのチェックリストと、ぼくの店のHPで見つかった3つ、WordPressをやめてHTMLだけのHPに作り変えた話。",
-  "image": "https://rental-space.net/assets/2026_10_23_rental_php_hero.png"
+  "image": "https://rental-space.net/assets/2026_10_23_rental_php_hero.png",
+  "isAccessibleForFree": false,
+  "hasPart": {
+    "@type": "WebPageElement",
+    "isAccessibleForFree": false,
+    "cssSelector": ".rsm-paywall"
+  }
 }
 </script>
 <!-- seo-head end -->
 <link rel="stylesheet" href="/assets/site-menu.css?v=20260930a">
 <link rel="stylesheet" href="/assets/link-card.css?v=20261005">
+<link rel="stylesheet" href="/assets/members/paywall.css">
 </head>
 <body class="article-page">
 <!-- site-menu start -->
@@ -88,6 +95,7 @@
 <!-- breadcrumb end -->
 <header class="article-header"><span class="category-badge">副業① レンタルスペース</span><h1>【PHP問題】レンタルスペースのWordPress、すぐにやること7つ</h1><time datetime="2026-10-23">2026.10.23</time></header>
 <div class="article-body">
+<div class="rsm-fade">
 <div class="article-image"><img alt="【PHP問題】レンタルスペースのWordPress、すぐにやること7つ" class="eyecatch-img" decoding="async" fetchpriority="high" height="1024" src="../assets/2026_10_23_rental_php_hero.png" style="display:block;width:100%;height:auto" width="1536"/></div>
 <p><strong>10月21日の夜、高市首相のXのアカウントが、今夜のうちに対応してほしいと「大至急のお願い」を出しました。</strong></p>
 <p>相手は、ホームページを動かしている「PHP」というしくみの、緊急の穴です。</p>
@@ -104,104 +112,38 @@
 <p>この記事で分かることは3つです。</p>
 <ul><li>何が起きたのか(むずかしい言葉なしで)</li><li>レンタルスペースのHPが、なぜ関係あるのか</li><li>今週やること7つ(チェックリスト)</li></ul>
 <hr/>
-<h2>何が起きたのか</h2>
-<p>PHPは、たくさんのHPの裏で動いているしくみです。</p>
-<p>WordPressも、PHPで動いています。</p>
-<p>10月21日、PHPを作っているチームが、緊急の穴を2つ直した新しい版を出しました。</p>
-<p>穴の中身は、<strong>ログインしなくても、外からHPのサーバーを好きに動かされてしまう</strong>、というものです。</p>
-<p>危なさの点数は、10点満点で9.2でした。</p>
-<p>PHPの公式は、すべての利用者に「直ちに更新を」と呼びかけています。</p>
-<div class="link-card-wrap"><a class="link-card" href="https://www.php.net/"><span class="lc-body"><span class="lc-title">PHP</span><span class="lc-desc">PHP is a popular general-purpose scripting language that powers everything from …</span><span class="lc-site">php.net</span></span><span class="lc-thumb"><img src="https://www.php.net/images/meta-image.png" alt="" loading="lazy"></span></a></div>
-<p>直った版は、8.5.12・8.4.27・8.3.36・8.2.35の4つです。</p>
-<p><strong>8.1より古い版は、ふつうの更新の対象から外れています。</strong></p>
-<p>穴をねらう動きも、すぐに始まりました。</p>
-<p>Cloudflare(HPを守るサービスの大手)の最高経営責任者は、ねらう動きが公表から2時間で数十万件、そのあと数百万件に増えたと報告しています。</p>
-<div class="link-card-wrap"><a class="link-card" href="https://www.itmedia.co.jp/news/article/2610/22/2000002516/"><span class="lc-body"><span class="lc-title">PHP「緊急」脆弱性悪用の試み、数百万件に　CloudflareのCEOが報告</span><span class="lc-desc">公表後45分で数万件、2時間以内に数十万件に跳ね上がり、その後、数百万件に達したという。</span><span class="lc-site">itmedia.co.jp</span></span><span class="lc-thumb"><img src="https://www.itmedia.co.jp/news/article/ogp/2610/22/2000002516/10010189/2048" alt="" loading="lazy"></span></a></div>
-<p>レンタルサーバーの会社も、緊急のメンテナンスをしました。</p>
-<hr/>
-<h2>レンタルスペースのHPが、なぜ関係あるのか</h2>
-<p>レンタルスペースのHPには、こんなものが入っていることが多いです。</p>
-<ul><li>予約や会員のプラグイン(お客さまの名前・メールアドレス)</li><li>お問い合わせフォーム(お客さまからのメッセージ)</li><li>何年も前に入れて、止めたままのプラグイン</li></ul>
-<p>HPを乗っ取られると、ページを書きかえられるだけではすみません。</p>
-<p>お客さまの情報が外に出たり、あなたのHPがほかへの攻撃の「踏み台」に使われたりします。</p>
-<p>セキュリティの専門家も、WordPressでHPを動かしている人は、全員が対応するべきだと呼びかけていました。</p>
-<p>プラグインではなく、PHPそのものの穴なので、プラグインの更新では直りません。</p>
-<div class="link-card-wrap"><a class="link-card" href="https://x.com/ds_nakajima/status/2112779177489563922"><span class="lc-body"><span class="lc-title">なかじ / 中島大介@AIセキュリティ顧問 (@ds_nakajima) on X</span><span class="lc-desc">ヤバさをあんまり理解できてない人もいそうだけど、マジでやばいやつ。CVSS9.2(10.0上限)なので、最悪レベルの脆弱性(緊急)です。 WordPressでサ…</span><span class="lc-site">x.com</span></span><span class="lc-thumb"><img src="https://pbs.twimg.com/profile_images/1968245887173603328/IkLsug8N_400x400.jpg" alt="" loading="lazy"></span></a></div>
-<p>そして、WordPressで作ったHPを直すのは、HPの持ち主です。</p>
-<p>誰かが代わりに直してくれる、ということはありません。</p>
-<hr/>
-<h2>例えば、ぼくの店で見つかった3つ</h2>
-<p>ぼくの店のHPも、WordPressで作っていました。</p>
-<p>点検したら、3つ見つかりました。</p>
-<ol>
-<li><strong>PHPの版が古かった</strong>: 2つのHPが7.4のまま。サーバー会社が「直しました」と出したのは8.2〜8.5だけで、7.4はその外でした</li>
-<li><strong>使っていないお客さまの情報が残っていた</strong>: 予約は別のサービスに移したのに、WordPressの中に1,000人をこえる会員の情報が残っていました</li>
-<li><strong>プラグインが古かった</strong>: 夏にサーバー会社から「このプラグインに穴があります」と警告が来ていたものも、更新されていませんでした</li>
-</ol>
-<p>管理者に、見覚えのない人はいませんでした。</p>
-<p>それでも、このままにはできません。</p>
-<p>まず、PHPを直った版(8.3.36)に切り替えました。</p>
-<p>お客さまの情報は、控えを取ってから消す準備をしています。</p>
-<p>そして、<strong>WordPressをやめて、HTMLだけのHPに作り変えました。</strong></p>
-<hr/>
-<h2>レンタルスペースのHPがやる仕事は、3つだけ</h2>
-<div class="article-image"><a href="../assets/2026_10_23_rental_php_wp_vs_html.webp"><img alt="WordPressのHPとHTMLだけのHPのちがい" decoding="async" height="864" loading="lazy" src="../assets/2026_10_23_rental_php_wp_vs_html.webp" style="display:block;width:100%;height:auto" width="1536"/></a></div>
-<p class="image-caption"><em>守るものが「ページだけ」になる</em></p>
-<p>作り変えると決めたのは、HPの仕事を書き出してみたからです。</p>
-<ol>
-<li>お店を見せる(写真・料金・アクセス)</li>
-<li>予約サイトへつなぐ(予約ボタン)</li>
-<li>お問い合わせを受ける</li>
-</ol>
-<p>予約は、予約サイトのしくみで受けています。</p>
-<p>お問い合わせは、Googleフォームなどで受けられます。</p>
-<p>つまり、<strong>レンタルスペースのHPには、PHPもWordPressも、もういりませんでした。</strong></p>
-<p>PHPを使わないHPなら、今回のようなPHPの穴は関係なくなります。</p>
-<hr/>
-<h2>すぐにやること7つ(チェックリスト)</h2>
-<p>コピーして、上から順に確かめてください。</p>
-<ol>
-<li><strong>あなたのHPがWordPressか確かめる</strong>(HPのアドレスの後ろに /wp-admin を付けて、ログイン画面が出ればWordPressです)</li>
-<li><strong>サーバーの管理画面で、PHPの版を見る</strong>(8.5.12・8.4.27・8.3.36・8.2.35より古ければ、切り替える)</li>
-<li><strong>使っていないプラグイン・テーマを消す</strong>(止めているだけでは、ファイルは外から呼べます)</li>
-<li><strong>残すプラグインとWordPressを、最新にする</strong>(自動更新もオンに)</li>
-<li><strong>中にあるお客さまの情報を確かめる</strong>(使っていない予約・会員の機能なら、控えを取って消す)</li>
-<li><strong>管理者の一覧を見る</strong>(見覚えのない人がいないか)</li>
-<li><strong>次に作り直すときは、PHPのいらないHPにする</strong></li>
-</ol>
-<p>1〜6は、今週のうちに。</p>
-<p>7は、時間ができたときで大丈夫です。</p>
-<p>でも、毎回このニュースにあわてなくてよくなるのは、7だけです。</p>
-<p>自分でやるのが不安な方は、サーバー会社の案内を確かめるか、HPを作った会社に相談してください。</p>
-<hr/>
-<h2>これから作るなら、最初からPHPのいらないHPで</h2>
-<p>これからHPを作る方、作り直す方には、ぼくが作った「レンタルスペースの公式HPメーカー」もあります。</p>
-<p>AIの質問に答えるだけで、<strong>予約ボタンつきの公式HPを、HTMLだけで作るツール</strong>です。</p>
-<p>WordPressもPHPも使いません。</p>
-<ul><li>最初の質問は、予約サイトの掲載ページのURLだけ。店名・住所・設備・写真はAIが先に読み取ります</li><li>予約ボタンは、いま使っている予約サイトにつながります</li><li>お問い合わせは、メール・電話・Googleフォーム・公式LINEなどから選べます</li></ul>
-<p>動かすのは、パソコンの中の作業まで任せられるAI(Claude CodeかCodex)です。</p>
-<div class="link-card-wrap"><a class="link-card" href="https://rental-space.net/kyokasho/hp/?utm_source=blog&amp;utm_medium=article&amp;utm_campaign=hp_php-wordpress"><span class="lc-body"><span class="lc-title">【レンスペ専用】【AI革命】10万円のHPを450円で作る</span><span class="lc-desc">レンタルスペース専用。AIの質問に答えるだけで、予約ボタンつきの公式HP。6用途・買い切り¥450。</span><span class="lc-site">rental-space.net</span></span><span class="lc-thumb"><img src="/kyokasho/hp/img/og_hp_v3.jpg" alt="" loading="lazy"></span></a></div>
-<p>HTMLだけのHPにしても、ドメインやサーバーの管理はなくなりません。</p>
-<p>それでも、守るものが「ページだけ」になるので、今回のような穴に追われることはぐっと減ります。</p>
-<p>AIをどこまで使うかは、各サービスの規約を確かめたうえで、ご自身の責任で決めてください。</p>
-<hr/>
-<h2>まとめ</h2>
-<p>PHPの緊急の穴。</p>
-<p>レンタルスペースのHPを持っている方に伝えたいのは、この3つです。</p>
-<ol>
-<li><strong>WordPressのHPは、PHPの穴の対象</strong>(プラグインの更新では直らない)</li>
-<li><strong>今週、PHPの版とお客さまの情報を確かめる</strong>(7つのチェックリスト)</li>
-<li><strong>レンタルスペースのHPの仕事は3つだけ</strong>。PHPのいらないHPにすれば、次からあわてなくていい</li>
-</ol>
-<p>今日の一歩は、これだけです。</p>
-<p><strong>サーバーの管理画面を開いて、PHPの版を1つ確かめてください。</strong></p>
-<p>あなたのHPは、何の版でしたか?</p>
-<hr/>
-<p>物件探しから、月いくら手元に入るかの計算、出店、撤退まで。23店舗の数字といっしょに、教科書にぜんぶ書いています。</p>
-<p>レンタルスペース経営の教科書</p>
-<div class="link-card-wrap"><a class="link-card" href="https://rental-space.net/kyokasho/?utm_source=blog&amp;utm_medium=article&amp;utm_campaign=rental_php-wordpress"><span class="lc-body"><span class="lc-title">レンタルスペース経営の教科書【完全バイブル】</span><span class="lc-desc">物件選び・収支の計算・開業・運営・拡大まで。累計23店舗の経験をまとめた全9部と付録15点のWeb教材。第0部を登録なしで全文読めます。</span><span class="lc-site">rental-space.net</span></span><span class="lc-thumb"><img src="/kyokasho/img/free-20260929/cover_v3.png" alt="" loading="lazy"></span></a></div>
-<p>販売価格は3部売れるごとに2,000円ずつ値上がりします（上限あり）。内容・最新価格は販売ページをご確認ください。</p>
-<hr/>
+</div>
+<!-- rsm-paywall start -->
+<section class="rsm-paywall" data-slug="2026-10-23-rental-space-wordpress-php-seven-steps" data-price="300" aria-label="続きは会員限定">
+  <div class="rsm-head">
+    <img src="/assets/duo_tarenagashi.png" alt="きくりん" width="64" height="64" loading="lazy">
+    <div><span class="rsm-kicker">会員限定</span><p class="rsm-title">この続きは、会員になると読めます</p></div>
+  </div>
+  <div class="rsm-toc"><div class="rsm-toc-label">この先の内容</div><ol><li>何が起きたのか</li><li>レンタルスペースのHPが、なぜ関係あるのか</li><li>例えば、ぼくの店で見つかった3つ</li><li>レンタルスペースのHPがやる仕事は、3つだけ</li><li>すぐにやること7つ(チェックリスト)</li><li>これから作るなら、最初からPHPのいらないHPで</li><li>まとめ</li></ol></div>
+  <div class="rsm-plans">
+    <a class="rsm-plan is-main" data-plan="monthly" href="/members/">
+      <span class="rsm-badge">いちばん人気</span>
+      <div class="rsm-plan-row"><span class="rsm-plan-name">月額プラン</span><span class="rsm-price">980円<small>/月</small></span></div>
+      <p class="rsm-plan-note">レンタルスペースの記事が、ぜんぶ読めます。新しい記事も毎週ふえます。</p>
+      <span class="rsm-cta">月額プランで続きを読む</span>
+    </a>
+    <div class="rsm-sub2">
+      <a class="rsm-plan" data-plan="yearly" href="/members/">
+        <div class="rsm-plan-row"><span class="rsm-plan-name">年額プラン</span><span class="rsm-price">9,800円<small>/年</small></span></div>
+        <p class="rsm-plan-note">2か月分おトク。ぜんぶ読めます。</p>
+        <span class="rsm-cta">年額で読む</span>
+      </a>
+      <a class="rsm-plan" data-plan="article" href="/members/">
+        <div class="rsm-plan-row"><span class="rsm-plan-name">この記事だけ</span><span class="rsm-price">300円</span></div>
+        <p class="rsm-plan-note">この1本だけ、ずっと読めます。</p>
+        <span class="rsm-cta">この記事を買う</span>
+      </a>
+    </div>
+  </div>
+  <p class="rsm-login">会員の方は <a data-rsm-login href="/members/">ログイン</a></p>
+  <p class="rsm-foot">月額・年額は自動で更新されます。解約はいつでも会員ページからできます。<br>お支払いはクレジットカード(Stripe)。<a href="/kyokasho/tokushoho.html#articles">特定商取引法にもとづく表記</a></p>
+</section>
+<!-- rsm-paywall end -->
 <p>▼もう1つの副業、AI社員だけのeBay輸出店の実録🐹</p>
 <div class="link-card-wrap"><a class="link-card" href="https://note.com/cham_ebay"><span class="lc-body"><span class="lc-title">チャム🐹 AI社員とebay無在庫の店長｜note</span><span class="lc-desc">ebay無在庫店の店長チャム🐹 社員はほぼAI、人間は梱包発送さんだけ。1ヶ月目+104,286円、2ヶ月目+131,283円。過去MAX200万に再挑戦。 中…</span><span class="lc-site">note.com</span></span><span class="lc-thumb"><img src="https://assets.st-note.com/production/uploads/images/303887425/76bdc39897e447dcf6e495f5de2e5a1a.png?fit=bounds&amp;format=jpeg&amp;height=1024&amp;quality=85&amp;width=1024" alt="" loading="lazy"></span></a></div>
 <p>▼ブログ(レンスペ×eBay、全記事まとめ)</p>
@@ -239,5 +181,7 @@
 </footer>
 <script src="../script.js"></script><script src="../track.js"></script>
 <script src="/assets/renspe-game-promo-v1.js" defer></script>
+<script src="/assets/members/config.js" defer></script>
+<script src="/assets/members/paywall.js" defer></script>
 </body>
 </html>

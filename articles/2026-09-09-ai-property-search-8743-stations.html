@@ -88,7 +88,13 @@
     }
   },
   "description": "全国8,743駅をAIで採点し、4県・12本の検索条件から223件を取得。144物件を判定し、11件にまとめて問い合わせたレンタルスペースの物件探しの実録です。",
-  "image": "https://rental-space.net/assets/2026_09_09_ai_property_eyecatch_title_v2_20260909.png"
+  "image": "https://rental-space.net/assets/2026_09_09_ai_property_eyecatch_title_v2_20260909.png",
+  "isAccessibleForFree": false,
+  "hasPart": {
+    "@type": "WebPageElement",
+    "isAccessibleForFree": false,
+    "cssSelector": ".rsm-paywall"
+  }
 }
 </script>
 <!-- seo-head end -->
@@ -96,6 +102,7 @@
 <link rel="stylesheet" href="/assets/site-footer.css?v=20260919">
 <link rel="stylesheet" href="/assets/site-menu.css?v=20260930a">
 <link rel="stylesheet" href="/assets/link-card.css?v=20261005">
+<link rel="stylesheet" href="/assets/members/paywall.css">
 </head>
 
 <body class="article-page">
@@ -125,6 +132,7 @@
             </header>
 
             <div class="article-body">
+<div class="rsm-fade">
 <div class="article-image"><img src="../assets/2026_09_09_ai_property_eyecatch_title_v2_20260909.png" alt="【レンスペ】AIで物件さがしをしてみた結果" width="1536" height="1024" fetchpriority="high"></div>
 <p>結論、11件の優良物件が見つかりました。</p>
 
@@ -162,108 +170,38 @@
 <p>そこで、6店舗目のダンススタジオを探すのを機に、<br>
 AIに全部任せてみることにしました。</p>
 
-<h2>手順1: 全8,743駅を、AIに採点させる</h2>
-
-<div class="article-image"><img src="../assets/2026_09_09_ai_property_z01_funnel_20260909.png" alt="全国8,743駅から10府県、4県、12条件へ絞る流れ" width="1536" height="1024" loading="lazy"></div>
-
-<p>最初にやったのは「どの駅に出すか」です。</p>
-
-<p>ダンススタジオに向く駅の型は、5年でだいたい分かっています。</p>
-
-<p>項目別に、条件を挙げて、それを全国8,743駅ぶん、AIに一気に点数をつけさせました。</p>
-
-<p>自分の感覚と数字が合っていたので、そのまま採用しました。</p>
-
-<p>結果、既存店と同じ型の駅があるのは<strong>10府県だけ</strong>でした。</p>
-
-<h2>手順2: 検索条件を保存させる</h2>
-
-<p>次は不動産サイトです。</p>
-
-<p>検索条件はいつもと同じ。</p>
-
-<p>いくつか壁がありました。</p>
-
-<p>こういう「サイトの癖」は、AIが実際に画面を操作して見つけてくれました。</p>
-
-<p>最終的に、4県ぶんで<strong>12本の検索条件</strong>を保存。</p>
-
-<p>その時点で、条件に当たる物件は223件ありました。</p>
-
-<h2>手順3: 223件を、判定ツールで採点させる</h2>
-
-<div class="article-image"><img src="../assets/2026_09_09_ai_property_z02_results_20260909.png" alt="223件を144物件にまとめ、11件・20件・9件・104件に判定した結果" width="1536" height="1024" loading="lazy"></div>
-
-<p>223件。<br>
-同じ部屋を何社もの仲介が載せているので、まとめると<strong>144物件</strong>です。</p>
-
-<p>これを、自作の物件判定ツールに通しました。<br>
-100点満点で、こう配点しています。</p>
-
-<p>結果は、こうでした。</p>
-
-<ul><li>◎ すぐ問い合わせ: <strong>11件</strong></li><li>○ 問い合わせる価値あり: 20件</li><li>△ 条件しだい: 9件</li><li>✕ 見送り: 104件</li></ul>
-
-<p>見送りの理由の1位は「家賃が基準を超える」で80件。<br>
-2位は「スケルトン」で47件。</p>
-
-<p>つまり、144件のうち、本気で見るべきは31件だけ。<br>
-毎朝これを目で選別していたと思うと、ちょっと気が遠くなります。</p>
-
-<h2>手順4: 11件に、まとめて問い合わせる</h2>
-
-<div class="article-image"><img src="../assets/2026_09_09_ai_property_z03_inquiry_20260909.png" alt="11件の物件をまとめて問い合わせ、SMS認証コードを入れて送信" width="1536" height="1024" loading="lazy"></div>
-
-<p>ここがいちばん驚いたところです。</p>
-
-<p>◎の11件を、AIがお気に入りに登録して、<br>
-不動産サイトの「まとめて問い合わせ」で1つのフォームにしました。</p>
-
-<p>問い合わせの文章は、5年使っている定型文です。</p>
-
-<p>名前、メール、電話番号。<br>
-ぜんぶAIが入れて、確認画面まで進めてくれました。</p>
-
-<p>最後に、スマホにSMSで認証コードが届きます。<br>
-それを入れて、送信ボタンを押す。</p>
-
-<p>ぼくの仕事は、これだけでした。</p>
-
-<p>11社に、問い合わせが飛びました。</p>
-
-<h2>AIに任せてわかったこと</h2>
-
-<p>AIなら数十駅を、同じ基準で毎日見られます。<br>
-基準がぶれないので、見落としもありません。</p>
-
-<p>一方で、変わらないこともあります。</p>
-
-<p>判定ツールが見ているのは、サイトに載っている数字だけです。<br>
-上下階や近隣の状況。<br>
-壁の厚さ、設備の状況、汚れや匂い。</p>
-
-<p>これは、内見して、自分の目で確かめるしかありません。</p>
-
-<p><strong>探すのはAI。決めるのは自分。</strong><br>
-分担が、はっきりしました。</p>
-
-<h2>まとめ</h2>
-
-<p>返事が来たら、内見です。<br>
-ここからは、ぼくの足の仕事です。</p>
-
-<p>結果はまたこのブログで書きます。</p>
-
-<hr>
-<p>▼この物件の探し方は、ぜんぶ教材にまとめてあります</p>
-
-<p>5年で23店舗を出したレンタルスペース経営の手順書です。<br>
-物件の見つけ方から、内装、集客、値付けまで書いてあります。</p>
-
-<p>『レンタルスペース経営の教科書』</p>
-<div class="link-card-wrap"><a class="link-card" href="https://rental-space.net/kyokasho/"><span class="lc-body"><span class="lc-title">レンタルスペース経営の教科書【完全バイブル】</span><span class="lc-desc">物件選び・収支の計算・開業・運営・拡大まで。累計23店舗の経験をまとめた全9部と付録15点のWeb教材。第0部を登録なしで全文読めます。</span><span class="lc-site">rental-space.net</span></span><span class="lc-thumb"><img src="/kyokasho/img/free-20260929/cover_v4.png" alt="" loading="lazy"></span></a></div>
-<p>販売価格は3部売れるごとに2,000円ずつ値上がりします（上限あり）。内容・最新価格は販売ページをご確認ください。</p>
-
+</div>
+<!-- rsm-paywall start -->
+<section class="rsm-paywall" data-slug="2026-09-09-ai-property-search-8743-stations" data-price="300" aria-label="続きは会員限定">
+  <div class="rsm-head">
+    <img src="/assets/duo_tarenagashi.png" alt="きくりん" width="64" height="64" loading="lazy">
+    <div><span class="rsm-kicker">会員限定</span><p class="rsm-title">この続きは、会員になると読めます</p></div>
+  </div>
+  <div class="rsm-toc"><div class="rsm-toc-label">この先の内容</div><ol><li>手順1: 全8,743駅を、AIに採点させる</li><li>手順2: 検索条件を保存させる</li><li>手順3: 223件を、判定ツールで採点させる</li><li>手順4: 11件に、まとめて問い合わせる</li><li>AIに任せてわかったこと</li><li>まとめ</li></ol></div>
+  <div class="rsm-plans">
+    <a class="rsm-plan is-main" data-plan="monthly" href="/members/">
+      <span class="rsm-badge">いちばん人気</span>
+      <div class="rsm-plan-row"><span class="rsm-plan-name">月額プラン</span><span class="rsm-price">980円<small>/月</small></span></div>
+      <p class="rsm-plan-note">レンタルスペースの記事が、ぜんぶ読めます。新しい記事も毎週ふえます。</p>
+      <span class="rsm-cta">月額プランで続きを読む</span>
+    </a>
+    <div class="rsm-sub2">
+      <a class="rsm-plan" data-plan="yearly" href="/members/">
+        <div class="rsm-plan-row"><span class="rsm-plan-name">年額プラン</span><span class="rsm-price">9,800円<small>/年</small></span></div>
+        <p class="rsm-plan-note">2か月分おトク。ぜんぶ読めます。</p>
+        <span class="rsm-cta">年額で読む</span>
+      </a>
+      <a class="rsm-plan" data-plan="article" href="/members/">
+        <div class="rsm-plan-row"><span class="rsm-plan-name">この記事だけ</span><span class="rsm-price">300円</span></div>
+        <p class="rsm-plan-note">この1本だけ、ずっと読めます。</p>
+        <span class="rsm-cta">この記事を買う</span>
+      </a>
+    </div>
+  </div>
+  <p class="rsm-login">会員の方は <a data-rsm-login href="/members/">ログイン</a></p>
+  <p class="rsm-foot">月額・年額は自動で更新されます。解約はいつでも会員ページからできます。<br>お支払いはクレジットカード(Stripe)。<a href="/kyokasho/tokushoho.html#articles">特定商取引法にもとづく表記</a></p>
+</section>
+<!-- rsm-paywall end -->
 <hr>
 <p>▼もう1つの副業、AI社員だけのeBay輸出店の実録🐹</p>
 <div class="link-card-wrap"><a class="link-card" href="https://note.com/cham_ebay"><span class="lc-body"><span class="lc-title">チャム🐹 AI社員とebay無在庫の店長｜note</span><span class="lc-desc">ebay無在庫店の店長チャム🐹 社員はほぼAI、人間は梱包発送さんだけ。1ヶ月目+104,286円、2ヶ月目+131,283円。過去MAX200万に再挑戦。 中…</span><span class="lc-site">note.com</span></span><span class="lc-thumb"><img src="https://assets.st-note.com/production/uploads/images/303887425/76bdc39897e447dcf6e495f5de2e5a1a.png?fit=bounds&amp;format=jpeg&amp;height=1024&amp;quality=85&amp;width=1024" alt="" loading="lazy"></span></a></div>
@@ -311,6 +249,8 @@ AIに全部任せてみることにしました。</p>
     <script src="../script.js"></script>
     <script src="../track.js"></script>
 <script src="/assets/renspe-game-promo-v1.js" defer></script>
+<script src="/assets/members/config.js" defer></script>
+<script src="/assets/members/paywall.js" defer></script>
 </body>
 
 </html>

@@ -70,12 +70,19 @@
     }
   },
   "description": "レンタルスペースのお客さま対応(電話・ポータルサイトのメッセージ・延長の案内・利用後のお礼)を、ほぼAIに任せたやり方5つ。直近30日の電話71件はすべてAIが受け、電話対応の時間は5.9時間から0時間に。すべてマネしてOKです。",
-  "image": "https://rental-space.net/assets/2026_11_04_rental_support_ai_hero.png"
+  "image": "https://rental-space.net/assets/2026_11_04_rental_support_ai_hero.png",
+  "isAccessibleForFree": false,
+  "hasPart": {
+    "@type": "WebPageElement",
+    "isAccessibleForFree": false,
+    "cssSelector": ".rsm-paywall"
+  }
 }
 </script>
 <!-- seo-head end -->
 <link rel="stylesheet" href="/assets/site-menu.css?v=20260930a">
 <link rel="stylesheet" href="/assets/link-card.css?v=20261005">
+<link rel="stylesheet" href="/assets/members/paywall.css">
 </head>
 <body class="article-page">
 <!-- site-menu start -->
@@ -88,6 +95,7 @@
 <!-- breadcrumb end -->
 <header class="article-header"><span class="category-badge">副業① レンタルスペース</span><h1>レンタルスペースのお客さま対応、ほぼAI化に成功しました</h1><time datetime="2026-11-04">2026.11.04</time></header>
 <div class="article-body">
+<div class="rsm-fade">
 <div class="article-image"><img alt="レンタルスペースのお客さま対応、ほぼAI化に成功しました" class="eyecatch-img" decoding="async" fetchpriority="high" height="1024" src="../assets/2026_11_04_rental_support_ai_hero.png" style="display:block;width:100%;height:auto" width="1536"/></div>
 <p><strong>レンタルスペースのお客さま対応、</strong></p>
 <p><strong>ほぼAI化に成功しました。</strong></p>
@@ -109,137 +117,38 @@
 </ol>
 <p>実際の画面を見せながら、1つずつ書きます。</p>
 <hr/>
-<h2>この記事を書いた人</h2>
-<div class="article-image"><a href="../assets/author_card_rensupe.webp"><img alt="この記事を書いた人 きくりん" decoding="async" height="1024" loading="lazy" src="../assets/author_card_rensupe.webp" style="display:block;width:100%;height:auto" width="1536"/></a></div>
-<p>この記事は、23店舗を出して、電話からポータルサイトのメッセージまで、お客さま対応をAIに任せてきたきくりんが書いています。</p>
-<p>直近30日の電話71件は、すべてAIが受けました。</p>
-<hr/>
-<h2>お客さま対応の中身を、まず数える</h2>
-<div class="article-table" tabindex="0" data-copy-image="../assets/2026_11_04_rental_support_ai_table01.png" data-copy-alt="表: メッセージの中身 / 件数(約5週間)"><table><thead><tr><th>メッセージの中身</th><th>件数(約5週間)</th></tr></thead><tbody><tr><td>利用目的の定型文・あいづち・入退室の報告など(返事がいらないか、定型文で済む)</td><td>144件</td></tr><tr><td>予約の変更・延長</td><td>30件</td></tr><tr><td>支払い・返金・領収書</td><td>14件</td></tr><tr><td>ポータルサイトの操作がわからない</td><td>12件</td></tr><tr><td>定期利用</td><td>11件</td></tr><tr><td>入室・鍵</td><td>10件</td></tr><tr><td>そのほか</td><td>36件</td></tr><tr><td><strong>合計</strong></td><td><strong>257件</strong></td></tr></tbody></table></div>
-<p>AIに任せる前に、どんな連絡が来ているかを数えてみてください。</p>
-<p>何を任せればいいかが、はっきりします。</p>
-<p>例えば、ぼくのお店では、約5週間でお客さまからのメッセージが257件ありました。</p>
-<p>そのうち、返事が必要なのは113件、1日3件ほどです。</p>
-<p>残りの半分以上は、予約のときの利用目的の定型文や、「ありがとうございました」のあいさつでした。</p>
-<p>返事が必要なものの中で、いちばん多いのが「予約の変更・延長」です。</p>
-<p>延長は、そのまま売上になります。</p>
-<p>返事の速さと中身は、レビューの★になります。</p>
-<p><strong>レンタルスペースのお客さま対応は、売上そのものです。</strong></p>
-<hr/>
-<h2>① AIに、お店の情報をぜんぶ教える</h2>
-<div class="article-image"><a href="../assets/2026_11_04_rental_support_ai_qa.webp"><img alt="AI電話の想定問答の一覧。お店ごと・ポータルサイトごとに答えを分けている" decoding="async" height="604" loading="lazy" src="../assets/2026_11_04_rental_support_ai_qa.webp" style="display:block;width:100%;height:auto" width="1070"/></a></div>
-<p class="image-caption"><em>出典: アイブリーの管理画面(2026年10月8日・ぼくのアカウント)</em></p>
-<p>最初にやるのは、AIにお店の情報をぜんぶ教えることです。</p>
-<p>AIは、知らないことは答えられません。</p>
-<p>教えるものは、何でもかんでもです。</p>
-<ul><li>ポータルサイトの掲載ページの文章</li><li>予約が入ったときの自動メッセージ</li><li>入り方の案内(鍵・暗証番号の伝え方・ゴミの捨て方など)</li><li>公式ホームページ</li><li>過去のメッセージのやりとり</li></ul>
-<p>教えたら、AIに「お客さまが聞きそうな質問と、その答え」を作ってもらいます。</p>
-<p>これが、AI電話の想定問答にもなります。</p>
-<p>例えば、ぼくのお店では、AIが最初に380件の想定問答を作りました。</p>
-<p>そのとき、資料どうしの食いちがいが17件見つかりました。</p>
-<p>ホームページとポータルサイトで、書いてあることがちがっていたのです。</p>
-<p>正解はぼくが決めて、ポータルサイトの掲載も15か所直しました。</p>
-<p><strong>AIに情報を教えると、掲載のまちがいまで見つかります。</strong></p>
-<hr/>
-<h2>② 電話は、AI電話に任せる</h2>
-<div class="article-image"><a href="../assets/2026_11_04_rental_support_ai_ivry.webp"><img alt="AI電話のダッシュボード。直近30日の電話71件を、すべてAIが受けた" decoding="async" height="520" loading="lazy" src="../assets/2026_11_04_rental_support_ai_ivry.webp" style="display:block;width:100%;height:auto" width="1040"/></a></div>
-<p class="image-caption"><em>出典: アイブリーの管理画面(2026年11月4日・ぼくのアカウント)</em></p>
-<p>「入り方がわからない」「鍵がない」「延長したい」。</p>
-<p>レンタルスペースの電話は、休日も夜中も鳴ります。</p>
-<p>ここは、AI電話のサービスに任せます。</p>
-<p>ぼくは「アイブリー」を使っています。</p>
-<p>お客さまが話した言葉をAIが聞き取って、①で作った想定問答から、お店ごとの答えを返します。</p>
-<p>▼<a href="https://passport.partnersuccess.app/referral/?id=36929875-2716-4109-904d-162d1c1f4f8d" rel="noopener" target="_blank">アイブリー(AIの電話自動応答)</a>【PR】</p>
-<p>上の画面のとおり、直近30日の電話は71件。</p>
-<p>71件すべて、AIが受けました。</p>
-<p>答えられなかった電話は、お客さまの話を文字にして、AIがショートメッセージやポータルサイトのメッセージで返します。</p>
-<p>火事・水漏れ・けが・閉じこめ・苦情の5つだけは、すぐにぼくのLINEに知らせが来ます。</p>
-<p>ポータルサイトやホームページに書く電話番号も、AI電話の番号にしました。</p>
-<p>おかげで、毎日のようにかかってきていた営業電話も、AIが出たとわかるとすぐに切れるようになりました。</p>
-<p>AI電話の設定は、こちらに書いています。</p>
-<div class="link-card-wrap"><a class="link-card" href="https://rental-space.net/articles/2026-10-28-rental-space-phone-ai-reply.html"><span class="lc-body"><span class="lc-title">https://rental-space.net/articles/2026-10-28-rental-space-phone-ai-reply.html</span><span class="lc-site">rental-space.net</span></span></a></div>
-<hr/>
-<h2>③ ポータルサイトのメッセージは、その日の0時までに返す</h2>
-<div class="article-image"><a href="../assets/2026_11_04_rental_support_ai_listing.webp"><img alt="スペースマーケットの掲載ページ。予約のしやすさ・返答率(1日以内)・返答時間が、お客さまにも見えている" decoding="async" height="232" loading="lazy" src="../assets/2026_11_04_rental_support_ai_listing.webp" style="display:block;width:100%;height:auto" width="750"/></a></div>
-<p class="image-caption"><em>出典: スペースマーケットの掲載ページ</em></p>
-<p>ポータルサイトは、ホストの返事の速さを数字にしています。</p>
-<p>しかもその数字は、予約する前のお客さまにも見えています。</p>
-<p>例えば、スペースマーケットの掲載ページには「返答率(1日以内)」と「返答時間」が出ます。</p>
-<p>返事が遅いホストだとわかれば、お客さまはほかのスペースを選びます。</p>
-<p><strong>返答率も、返答時間も、予約に直結します。</strong></p>
-<p>ここで気をつけたいのが、「1日以内」の区切りです。</p>
-<p>「24時間以内」ではなく、その日の0時で区切られます。</p>
-<p><strong>その日に来たメッセージには、その日の0時までに返さないと、100%になりません。</strong></p>
-<p>しかも最近は、退室のときの状況報告も、メッセージで届くようになりました。</p>
-<div class="article-image"><a href="../assets/2026_11_04_rental_support_ai_checkout.webp"><img alt="ゲストが退室時の状態を記録しました。23時20分に届いた退室の報告(写真はぼかしています)" decoding="async" height="876" loading="lazy" src="../assets/2026_11_04_rental_support_ai_checkout.webp" style="display:block;width:100%;height:auto" width="1284"/></a></div>
-<p class="image-caption"><em>出典: スペースマーケットのメッセージ画面。お客さまが撮った部屋の写真はぼかしています</em></p>
-<p>例えば、23時まで使った人が退室の報告を送ってきたら、0時までに返す必要があります。</p>
-<p>夜中に、人がずっと画面を見ているのは無理です。</p>
-<p>ここを、AIに任せます。</p>
-<div class="article-image"><a href="../assets/2026_11_04_rental_support_ai_inbox.webp"><img alt="受信箱。ポータルサイト・メール・LINEのお客さま対応が、1か所に集まる" decoding="async" height="355" loading="lazy" src="../assets/2026_11_04_rental_support_ai_inbox.webp" style="display:block;width:100%;height:auto" width="1070"/></a></div>
-<p class="image-caption"><em>ぼくの受信箱。お客さまの名前と本文はぼかしています</em></p>
-<ol>
-<li><strong>人の確認がいらないものは、AIがそのまま返す</strong>(退室の報告・お礼・利用目的の定型文など)</li>
-<li><strong>質問は、AIが下書きを作る</strong>(予約のカレンダーと掲載の文章で事実を確かめてから。あなたは読んで「送って」と言うだけ)</li>
-<li><strong>人の対応が必要なものは、0時までにAIが一度返す</strong>(「内容を確認のうえ、担当者より追ってご連絡いたします」と返して、翌日に人が折り返す)</li>
-</ol>
-<p>例えば、ぼくのお店では、夜の23時20分・40分・55分の3回、まだ返事をしていない会話がないかをAIが見て、0時までに返しています。</p>
-<p>昼間は、AIの下書きを「送って」と言うだけなので、返答時間も短くなります。</p>
-<p>なお、ポータルサイトの規約で、こうした自動化が制限されている可能性があります。</p>
-<p><strong>使うかどうか・どこまで任せるかは、各ポータルサイトの規約を確かめたうえで、ご自身の責任で</strong>お願いします。</p>
-<p>ぼくはAIに任せていますが、AIには下書きだけ作らせて、送るのは自分で押す、という使い方もできます。</p>
-<hr/>
-<h2>④ 延長の案内は、終了30分前にAIが送る</h2>
-<div class="article-image"><a href="../assets/2026_11_04_rental_support_ai_extend.webp"><img alt="延長の案内は、終了30分前にAIが送る。空いていれば延長のしかた、次の予約があれば時間内の退室のお願い" decoding="async" height="864" loading="lazy" src="../assets/2026_11_04_rental_support_ai_extend.webp" style="display:block;width:100%;height:auto" width="1536"/></a></div>
-<p>延長の相談は、返事が必要なメッセージの中でいちばん多い中身です。</p>
-<p>でも、延長のしかたがわからないと、お客さまはそのまま帰ってしまいます。</p>
-<p>そこで、利用が終わる30分前に、AIがメッセージを送ります。</p>
-<ol>
-<li>予約のカレンダーで、終わったあとの30分が空いているかを見る</li>
-<li>空いていれば、そのポータルサイトでの延長のしかたを送る</li>
-<li>次の予約があれば、延長できないことと、時間内の退室のお願いを送る</li>
-</ol>
-<p><strong>延長の案内は、売上を取りにいくメッセージです。</strong></p>
-<p>しかも、次の予約があるときは、前の人が長引くトラブルも防げます。</p>
-<p>例えば、ぼくのお店では、スペースマーケット・インスタベース・カシカシの3つのポータルサイトで、この案内をAIが送っています。</p>
-<hr/>
-<h2>⑤ 利用後の★5とお礼は、翌朝AIが送る</h2>
-<div class="article-image"><a href="../assets/2026_11_04_rental_support_ai_review.webp"><img alt="レビューとお礼の自動送信の設定。利用の翌朝、★5とお礼を送る" decoding="async" height="364" loading="lazy" src="../assets/2026_11_04_rental_support_ai_review.webp" style="display:block;width:100%;height:auto" width="525"/></a></div>
-<p class="image-caption"><em>ぼくの受信箱の、レビューの画面</em></p>
-<p>ポータルサイトでは、ホストもお客さまにレビューを書けます。</p>
-<p>レビューとお礼を送るときに、お客さまへのレビューのお願いも1行入れておきます。</p>
-<p>ここも、AIに任せられます。</p>
-<ol>
-<li>利用が終わった翌朝に、★5の評価とお礼のメッセージを送る</li>
-<li>退室の記録が「問題なく退室しました」なら、その場で送る</li>
-<li>汚れや破損など、問題があった予約だけは止めて、人が見る</li>
-</ol>
-<p><strong>お礼は、気づいたときに送るのではなく、毎回決まった時間に送るのが大事です。</strong></p>
-<p>忙しい日も、旅行中も、送り忘れがなくなります。</p>
-<p>例えば、ぼくのお店では、スペースマーケットとインスタベースで、この流れをAIが回しています。</p>
-<hr/>
-<h2>まとめ</h2>
-<div class="article-image"><a href="../assets/2026_11_04_rental_support_ai_summary.webp"><img alt="まとめ: 情報を教える/電話はAI電話/メッセージは0時までに/延長は30分前/お礼は翌朝" decoding="async" height="864" loading="lazy" src="../assets/2026_11_04_rental_support_ai_summary.webp" style="display:block;width:100%;height:auto" width="1536"/></a></div>
-<p>レンタルスペースのお客さま対応、ほぼAI化できます。</p>
-<p>やり方は、5つです。</p>
-<ol>
-<li><strong>AIに、お店の情報をぜんぶ教える</strong>(掲載内容・自動メッセージ・入り方の案内・過去のやりとり)</li>
-<li><strong>電話は、AI電話に任せる</strong>(答えられないときは文字で返す・急ぎの5つだけ知らせる)</li>
-<li><strong>ポータルサイトのメッセージは、その日の0時までに返す</strong>(人の確認がいらないものはAIがそのまま・質問は下書き・人の対応が必要なものは一度返して担当者が折り返す)</li>
-<li><strong>延長の案内は、終了30分前にAIが送る</strong>(空いていれば延長のしかた、次の予約があれば時間内の退室のお願い)</li>
-<li><strong>利用後の★5とお礼は、翌朝AIが送る</strong>(問題があった予約だけ止める)</li>
-</ol>
-<p>すべて、マネしてOKです。</p>
-<p>あなたのスペースで、いま、いちばん時間を取られているお客さま対応は何ですか?</p>
-<hr/>
-<p>▼この記事の仕組みを、ツールごと1冊にまとめています(11月11日発売)</p>
-<p>『【AI×店舗】電話・メール・LINE、お客さま対応をAIに任せる』</p>
-<p>電話・ポータルサイトのメッセージ・延長の案内・利用後のお礼まで、レンタルスペースのお客さま対応をAIに任せる全手順です。</p>
-<p>そのまま入れられる道具(AIのスキルとテンプレート)をつけます。</p>
-<p>いま事前登録すると、発売日に10%オフのリンクが届きます。</p>
-<p>登録した方には、先行特典「AIで、お店のホームページを作る手順書」をすぐにお送りします。</p>
-<div class="link-card-wrap"><a class="link-card" href="https://rental-space.net/kyokasho/ai-tenpo/?utm_source=blog&amp;utm_medium=article&amp;utm_campaign=rental-space-message-ai"><span class="lc-body"><span class="lc-title">【AI×店舗】電話・メール・LINE、お客さま対応をAIに任せる｜11/11発売・事前登録で10%オフ</span><span class="lc-desc">電話・メール・予約サイト・LINEのお客さま対応を、AIに任せる全手順とツール。事前登録で10%オフ+先行特典「AIで、お店のホームページを作る手順書」。</span><span class="lc-site">rental-space.net</span></span><span class="lc-thumb"><img src="/kyokasho/ai-tenpo/img/cover.png" alt="" loading="lazy"></span></a></div>
-<hr/>
+</div>
+<!-- rsm-paywall start -->
+<section class="rsm-paywall" data-slug="2026-11-04-rental-space-customer-support-ai" data-price="300" aria-label="続きは会員限定">
+  <div class="rsm-head">
+    <img src="/assets/duo_tarenagashi.png" alt="きくりん" width="64" height="64" loading="lazy">
+    <div><span class="rsm-kicker">会員限定</span><p class="rsm-title">この続きは、会員になると読めます</p></div>
+  </div>
+  <div class="rsm-toc"><div class="rsm-toc-label">この先の内容</div><ol><li>この記事を書いた人</li><li>お客さま対応の中身を、まず数える</li><li>① AIに、お店の情報をぜんぶ教える</li><li>② 電話は、AI電話に任せる</li><li>③ ポータルサイトのメッセージは、その日の0時までに返す</li><li>④ 延長の案内は、終了30分前にAIが送る</li><li>⑤ 利用後の★5とお礼は、翌朝AIが送る</li><li>まとめ</li></ol></div>
+  <div class="rsm-plans">
+    <a class="rsm-plan is-main" data-plan="monthly" href="/members/">
+      <span class="rsm-badge">いちばん人気</span>
+      <div class="rsm-plan-row"><span class="rsm-plan-name">月額プラン</span><span class="rsm-price">980円<small>/月</small></span></div>
+      <p class="rsm-plan-note">レンタルスペースの記事が、ぜんぶ読めます。新しい記事も毎週ふえます。</p>
+      <span class="rsm-cta">月額プランで続きを読む</span>
+    </a>
+    <div class="rsm-sub2">
+      <a class="rsm-plan" data-plan="yearly" href="/members/">
+        <div class="rsm-plan-row"><span class="rsm-plan-name">年額プラン</span><span class="rsm-price">9,800円<small>/年</small></span></div>
+        <p class="rsm-plan-note">2か月分おトク。ぜんぶ読めます。</p>
+        <span class="rsm-cta">年額で読む</span>
+      </a>
+      <a class="rsm-plan" data-plan="article" href="/members/">
+        <div class="rsm-plan-row"><span class="rsm-plan-name">この記事だけ</span><span class="rsm-price">300円</span></div>
+        <p class="rsm-plan-note">この1本だけ、ずっと読めます。</p>
+        <span class="rsm-cta">この記事を買う</span>
+      </a>
+    </div>
+  </div>
+  <p class="rsm-login">会員の方は <a data-rsm-login href="/members/">ログイン</a></p>
+  <p class="rsm-foot">月額・年額は自動で更新されます。解約はいつでも会員ページからできます。<br>お支払いはクレジットカード(Stripe)。<a href="/kyokasho/tokushoho.html#articles">特定商取引法にもとづく表記</a></p>
+</section>
+<!-- rsm-paywall end -->
 <p>▼もう1つの副業、AI社員だけのeBay輸出店の実録🐹</p>
 <div class="link-card-wrap"><a class="link-card" href="https://note.com/cham_ebay"><span class="lc-body"><span class="lc-title">チャム🐹 AI社員とebay無在庫の店長｜note</span><span class="lc-desc">ebay無在庫店の店長チャム🐹 社員はほぼAI、人間は梱包発送さんだけ。1ヶ月目+104,286円、2ヶ月目+131,283円。過去MAX200万に再挑戦。 中…</span><span class="lc-site">note.com</span></span><span class="lc-thumb"><img src="https://assets.st-note.com/production/uploads/images/303887425/76bdc39897e447dcf6e495f5de2e5a1a.png?fit=bounds&amp;format=jpeg&amp;height=1024&amp;quality=85&amp;width=1024" alt="" loading="lazy"></span></a></div>
 <p>▼ブログ(レンスペ×eBay、全記事まとめ)</p>
@@ -277,5 +186,7 @@
 </footer>
 <script src="../script.js"></script><script src="../track.js"></script>
 <script src="/assets/renspe-game-promo-v1.js" defer></script>
+<script src="/assets/members/config.js" defer></script>
+<script src="/assets/members/paywall.js" defer></script>
 </body>
 </html>

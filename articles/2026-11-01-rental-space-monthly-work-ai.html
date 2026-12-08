@@ -70,12 +70,19 @@
     }
   },
   "description": "レンタルスペースの月初の作業(定期利用のお客さまへの請求・外注さんへの報酬・売上と利益の集計)をAIに任せたら、朝のうちに終わりました。ビフォー・アフターの表、定期利用者専用のマイページ、外注さんの報告アプリ、月別のグラフにする1つの表、任せる前に決めておく3つを、表つきで解説。",
-  "image": "https://rental-space.net/assets/2026_11_01_rental_monthly_ai_hero.png"
+  "image": "https://rental-space.net/assets/2026_11_01_rental_monthly_ai_hero.png",
+  "isAccessibleForFree": false,
+  "hasPart": {
+    "@type": "WebPageElement",
+    "isAccessibleForFree": false,
+    "cssSelector": ".rsm-paywall"
+  }
 }
 </script>
 <!-- seo-head end -->
 <link rel="stylesheet" href="/assets/site-menu.css?v=20260930a">
 <link rel="stylesheet" href="/assets/link-card.css?v=20261005">
+<link rel="stylesheet" href="/assets/members/paywall.css">
 </head>
 <body class="article-page">
 <!-- site-menu start -->
@@ -88,6 +95,7 @@
 <!-- breadcrumb end -->
 <header class="article-header"><span class="category-badge">副業① レンタルスペース</span><h1>AIにレンスペの月初作業を任せてみた結果</h1><time datetime="2026-11-01">2026.11.01</time></header>
 <div class="article-body">
+<div class="rsm-fade">
 <div class="article-image"><img alt="AIにレンスペの月初作業を任せてみた結果" class="eyecatch-img" decoding="async" fetchpriority="high" height="1024" src="../assets/2026_11_01_rental_monthly_ai_hero.png" style="display:block;width:100%;height:auto" width="1536"/></div>
 <p><strong>レンタルスペースの月初の作業が、朝のうちに終わりました。</strong></p>
 <div class="article-table" tabindex="0" data-copy-image="../assets/2026_11_01_rental_monthly_ai_table01.png" data-copy-alt="表: 月初の作業 / 中身"><table><thead><tr><th>月初の作業</th><th>中身</th></tr></thead><tbody><tr><td>1. 定期利用のお客さま</td><td>支払いの確認・請求書・領収書</td></tr><tr><td>2. 外注さん</td><td>報酬の計算・明細・支払い</td></tr><tr><td>3. 売上と利益の集計</td><td>予約サイトの売上・定期の売上・入金の集計</td></tr></tbody></table></div>
@@ -98,89 +106,38 @@
 <p>月初の時間が、今月の対策を考える時間に変わりました。</p>
 <p>この記事では、ビフォー・アフターと、任せる前に決めておく3つを書きます。</p>
 <hr/>
-<h2>この記事を書いた人</h2>
-<div class="article-image"><a href="../assets/author_card_rensupe.webp"><img alt="この記事を書いた人 きくりん" decoding="async" height="1024" loading="lazy" src="../assets/author_card_rensupe.webp" style="display:block;width:100%;height:auto" width="1536"/></a></div>
-<p>この記事は、23店舗を出し、定期のお客さま15名への請求と外注さん7人への報酬を、朝のうちに終わらせたきくりんが書いています。</p>
-<hr/>
-<h2>面倒なのは、集計だけじゃない</h2>
-<div class="article-image"><a href="../assets/2026_11_01_rental_monthly_ai_before_after.webp"><img alt="ビフォーは1日がかり、アフターは朝のうちに" decoding="async" height="864" loading="lazy" src="../assets/2026_11_01_rental_monthly_ai_before_after.webp" style="display:block;width:100%;height:auto" width="1536"/></a></div>
-<p>月初の作業は、売上の集計だけではありません。</p>
-<p>定期利用のお客さまへの請求と、外注さんへの支払いも続きます。</p>
-<div class="article-table" tabindex="0" data-copy-image="../assets/2026_11_01_rental_monthly_ai_table02.png" data-copy-alt="表: 作業 / ビフォー(手作業) / アフター(AI) / ぼくに残ったこと"><table><thead><tr><th>作業</th><th>ビフォー(手作業)</th><th>アフター(AI)</th><th>ぼくに残ったこと</th></tr></thead><tbody><tr><td>売上集計</td><td>予約サイトごとにダウンロードして、店舗ごとに手入力</td><td>店舗とジャンル別に1つの表にまとめる</td><td>AIが取れないサイトのデータを渡す</td></tr><tr><td>定期利用</td><td>入金の確認・カレンダーから計算・割引・請求書・領収書・メッセージ</td><td>全部</td><td>質問に答えて、送る前に見る</td></tr><tr><td>外注さん</td><td>報告の確認・明細・メッセージ・振込</td><td>報告とLINEの照合・明細・メッセージ・振込の一覧</td><td>振り込む</td></tr><tr><td>月別の推移</td><td>手が回らない</td><td>先月までの表に足して、グラフを更新</td><td>グラフを見て、次の手を決める</td></tr></tbody></table></div>
-<p>ぼくは最大で23店舗を運営していたので、ビフォーは本当に面倒でした。</p>
-<p>レンタルスペース仲間との会話でも、よく聞きます。</p>
-<ul><li>「売上と利益の集計が毎月面倒」</li><li>「領収書の発行が、地味に面倒」</li><li>「メールとカレンダーから売上を出そうとしたら、量が多すぎて途中でやめた」</li></ul>
-<p>AIが得意なのは、まさにこの「集めて、そろえて、突き合わせる」作業です。</p>
-<p>ぼくの手に残ったのは、「決めること」と「お金を動かすこと」だけでした。</p>
-<p>例えば、ぼくはClaude Codeに、この4つを別々に頼んでいます。</p>
-<p>1つが終わるのを待たずに、同じ朝に4つ同時に進みます。</p>
-<hr/>
-<h2>定期利用のお客さまの請求も、AIで回る</h2>
-<div class="article-image"><a href="../assets/2026_11_01_rental_monthly_ai_mypage_home.webp"><img alt="定期利用者専用のマイページのホーム" decoding="async" height="1688" loading="lazy" src="../assets/2026_11_01_rental_monthly_ai_mypage_home.webp" style="display:block;width:100%;max-width:360px;height:auto;margin:0 auto" width="780"/></a></div>
-<p class="image-caption"><em>定期利用者専用のマイページ(デモのお客さまの画面)</em></p>
-<p>定期利用は、店を安定させてくれる一方で、月初の手間がいちばんかかるお客さまです。</p>
-<p>利用の回数も、支払い方法も、人ごとにちがうからです。</p>
-<div class="article-table" tabindex="0" data-copy-image="../assets/2026_11_01_rental_monthly_ai_table03.png" data-copy-alt="表: 流れ / AIがやること / ぼくがやること"><table><thead><tr><th>流れ</th><th>AIがやること</th><th>ぼくがやること</th></tr></thead><tbody><tr><td>1. 先月分の入金</td><td>銀行・PayPay・カードの履歴と突き合わせる</td><td>なし</td></tr><tr><td>2. 未払い・二重払い</td><td>一覧にして聞いてくる</td><td>どうするか決める</td></tr><tr><td>3. 今月の請求</td><td>カレンダーから回数を数え、割引を当てて請求書とメール文を作る</td><td>中身を見る</td></tr><tr><td>4. 送信</td><td>OKのあとに送り、届いたかまで確かめる</td><td>OKを出す</td></tr></tbody></table></div>
-<p>さらに、ぼくは定期利用者専用の「マイページ」をAIで作成しました。</p>
-<p>これにより、お客さまが自分でできることが増えました。</p>
-<div class="article-table" tabindex="0" data-copy-image="../assets/2026_11_01_rental_monthly_ai_table04.png" data-copy-alt="表: お客さまが自分でできること / 店がしなくてよくなること"><table><thead><tr><th>お客さまが自分でできること</th><th>店がしなくてよくなること</th></tr></thead><tbody><tr><td>今月の利用回数と、見込みの金額を見る</td><td>金額を1人ずつ伝える</td></tr><tr><td>請求書を見て、そのままカードで払う</td><td>支払いのリンクを送る</td></tr><tr><td>お休み・日時の変更・追加の予約</td><td>予約を手で直す</td></tr><tr><td>入金のあとに、宛名を変えて領収書を出す</td><td>領収書を作って送る</td></tr></tbody></table></div>
-<div class="article-image"><a href="../assets/2026_11_01_rental_monthly_ai_mypage_receipt.webp"><img alt="領収書の宛名と但し書きを入れる画面" decoding="async" height="732" loading="lazy" src="../assets/2026_11_01_rental_monthly_ai_mypage_receipt.webp" style="display:block;width:100%;max-width:420px;height:auto;margin:0 auto" width="780"/></a></div>
-<p class="image-caption"><em>領収書の宛名と但し書きは、お客さまが自分で入れられます(デモの画面)</em></p>
-<p>請求書もマイページに届きます。</p>
-<p>月初のぼくの仕事は、AIが作った請求を確かめて「公開する」を押すだけです。</p>
-<p>定期利用そのものの集め方は、こちらに書いています。</p>
-<div class="link-card-wrap"><a class="link-card" href="https://rental-space.net/articles/2026-10-02-dance-studio-teacher-regular.html"><span class="lc-body"><span class="lc-title">レンスペの定期利用28本、月約40万円の集め方</span><span class="lc-desc">レンタルスペースの中でも、ダンスのレンタルスタジオの集客は、教室の先生の定期利用が土台です。いま5店舗で定期利用28本、定期だけで月約40万円。差をつける4つの…</span><span class="lc-site">rental-space.net</span></span><span class="lc-thumb"><img src="/assets/2026_10_02_dance_teacher_hero.png" alt="" loading="lazy"></span></a></div>
-<hr/>
-<h2>外注さんの報酬は、報告とLINEを突き合わせる</h2>
-<div class="article-image"><a href="../assets/2026_11_01_rental_monthly_ai_report_line.webp"><img alt="アプリの報告とLINEの連絡をAIが突き合わせる" decoding="async" height="864" loading="lazy" src="../assets/2026_11_01_rental_monthly_ai_report_line.webp" style="display:block;width:100%;height:auto" width="1536"/></a></div>
-<p>清掃などの外注さんの報酬は、「報告の漏れ」と「二重」がいちばんこわいです。</p>
-<p>払いすぎも、払い忘れも、信頼をなくします。</p>
-<p>ぼくの店では、外注さんの報告を、AIで作った報告アプリで受けています。</p>
-<div class="article-table" tabindex="0" data-copy-image="../assets/2026_11_01_rental_monthly_ai_table05.png" data-copy-alt="表: 報告アプリでできること / だれが"><table><thead><tr><th>報告アプリでできること</th><th>だれが</th></tr></thead><tbody><tr><td>スマホで清掃のチェックと写真を送る</td><td>外注さん</td></tr><tr><td>報告をその店のLINEグループに届ける</td><td>アプリ</td></tr><tr><td>毎月1日の朝9時に、先月分の報酬を確定する</td><td>アプリ</td></tr><tr><td>自分の報酬明細を見て、PDFで保存する</td><td>外注さん</td></tr></tbody></table></div>
-<p>それでも、アプリへの報告し忘れや、LINEだけでの連絡は起きます。</p>
-<p>だから、AIにはアプリの記録だけでなく、LINEのやりとりも読ませます。</p>
-<div class="article-table" tabindex="0" data-copy-image="../assets/2026_11_01_rental_monthly_ai_table06.png" data-copy-alt="表: AIが拾うこと / よくある例 / ぼくがやること"><table><thead><tr><th>AIが拾うこと</th><th>よくある例</th><th>ぼくがやること</th></tr></thead><tbody><tr><td>LINEだけの報告</td><td>アプリに出し忘れた清掃</td><td>足すか決める</td></tr><tr><td>同じ日の2回の報告</td><td>二重に送った報告</td><td>どちらを残すか決める</td></tr><tr><td>立てかえのレシート</td><td>ゴミ袋・消耗品</td><td>払うか決める</td></tr></tbody></table></div>
-<p>明細は、振込が終わってから送るようにしました。</p>
-<p>「明細は届いたのに、まだ振り込まれていない」という行き違いが起きないからです。</p>
-<hr/>
-<h2>月別のグラフにすると、締めが分析になる</h2>
-<div class="article-image"><a href="../assets/2026_11_01_rental_monthly_ai_one_table_graph.webp"><img alt="1つの表から月別のグラフへ" decoding="async" height="864" loading="lazy" src="../assets/2026_11_01_rental_monthly_ai_one_table_graph.webp" style="display:block;width:100%;height:auto" width="1536"/></a></div>
-<p>締めの数字は、その月だけ見ても、よかったのか悪かったのか分かりません。</p>
-<p>先月や去年と比べてはじめて、意味が出ます。</p>
-<p>おすすめは、全部の数字を「1つの表」に入れることです。</p>
-<p>列はこの7つで足ります。</p>
-<div class="article-table" tabindex="0" data-copy-image="../assets/2026_11_01_rental_monthly_ai_table07.png" data-copy-alt="表: 列 / 入れるもの"><table><thead><tr><th>列</th><th>入れるもの</th></tr></thead><tbody><tr><td>月</td><td>2026年10月 など</td></tr><tr><td>事業</td><td>レンタルスペース・ほかの副業</td></tr><tr><td>店舗</td><td>店の名前</td></tr><tr><td>ジャンル</td><td>ダンス・撮影・会議室 など</td></tr><tr><td>何の数字か</td><td>売上・利益・件数</td></tr><tr><td>金額</td><td>数字</td></tr><tr><td>状態</td><td>見込み/確定</td></tr></tbody></table></div>
-<p>この形にしておけば、売上・利益・店舗・ジャンルを切りかえて見られるグラフを、AIが作ってくれます。</p>
-<p>毎月1回、AIが新しい月の行を足すだけで、グラフも新しくなります。</p>
-<p>例えば、ぼくの店では、見込みの段階で2つのことが分かりました。</p>
-<ul><li>撮影の店が、先月の赤字から黒字に戻った</li><li>ある1店が、続けるかを考える目安を下回りそう</li></ul>
-<p>月初の朝に、次に手を入れる店が決まりました。</p>
-<hr/>
-<h2>任せる前に決めておく3つ</h2>
-<div class="article-table" tabindex="0" data-copy-image="../assets/2026_11_01_rental_monthly_ai_table08.png" data-copy-alt="表: 決めること / 理由"><table><thead><tr><th>決めること</th><th>理由</th></tr></thead><tbody><tr><td>1. 数字の置き場所を1か所にする</td><td>予約サイトごとに表を分けると、AIも毎月迷う</td></tr><tr><td>2. 見込みと確定を分ける</td><td>精算書などはあとから届く。先に見込み、届いたら上書き</td></tr><tr><td>3. お金と外に送るものは、どこで止めるか</td><td>ぼくは送る前と振り込む前だけ自分で見る</td></tr></tbody></table></div>
-<p>3つめは、店ごとに決めてかまいません。</p>
-<p>ただ、お客さまの名前や連絡先をAIに渡すことになります。</p>
-<p>使うAIの規約やデータの扱いを確かめたうえで、ご自身の責任で決めてください。</p>
-<p>ぼくは任せていますが、不安なら、名前を伏せて集計だけ任せる道もあります。</p>
-<hr/>
-<h2>まとめ</h2>
-<div class="article-image"><a href="../assets/2026_11_01_rental_monthly_ai_summary.webp"><img alt="月初をAIに任せるポイント3つ" decoding="async" height="864" loading="lazy" src="../assets/2026_11_01_rental_monthly_ai_summary.webp" style="display:block;width:100%;height:auto" width="1536"/></a></div>
-<p>月初の作業をAIに任せて分かったのは、この3つでした。</p>
-<ol>
-<li>面倒なのは、集計・定期の請求・外注さんの支払いの3つが重なること</li>
-<li>AIが集めて突き合わせ、ぼくには「決める」と「払う」だけが残る</li>
-<li>1つの表に入れておけば、締めがそのまま月別の分析になる</li>
-</ol>
-<p>1日つぶれていた月初が、朝のうちに終わります。</p>
-<p>残りの時間で、「今月どうするか」を考えられます。</p>
-<p>あなたの店の月初の作業、いちばん時間がかかっているのはどれですか?</p>
-<p>まずはその1つだけ、AIに頼んでみてください。</p>
-<hr/>
-<p>ジャンル選びから物件探し、出店、撤退まで。23店舗の数字といっしょに、教科書にぜんぶ書いています。</p>
-<p>レンタルスペース経営の教科書</p>
-<div class="link-card-wrap"><a class="link-card" href="https://rental-space.net/kyokasho/?utm_source=blog&amp;utm_medium=article&amp;utm_campaign=rental_rental-space-monthly-close-ai"><span class="lc-body"><span class="lc-title">レンタルスペース経営の教科書【完全バイブル】</span><span class="lc-desc">物件選び・収支の計算・開業・運営・拡大まで。累計23店舗の経験をまとめた全9部と付録15点のWeb教材。第0部を登録なしで全文読めます。</span><span class="lc-site">rental-space.net</span></span><span class="lc-thumb"><img src="/kyokasho/img/free-20260929/cover_v3.png" alt="" loading="lazy"></span></a></div>
-<p>販売価格は3部売れるごとに2,000円ずつ値上がりします（上限あり）。内容・最新価格は販売ページをご確認ください。</p>
-<hr/>
+</div>
+<!-- rsm-paywall start -->
+<section class="rsm-paywall" data-slug="2026-11-01-rental-space-monthly-work-ai" data-price="300" aria-label="続きは会員限定">
+  <div class="rsm-head">
+    <img src="/assets/duo_tarenagashi.png" alt="きくりん" width="64" height="64" loading="lazy">
+    <div><span class="rsm-kicker">会員限定</span><p class="rsm-title">この続きは、会員になると読めます</p></div>
+  </div>
+  <div class="rsm-toc"><div class="rsm-toc-label">この先の内容</div><ol><li>この記事を書いた人</li><li>面倒なのは、集計だけじゃない</li><li>定期利用のお客さまの請求も、AIで回る</li><li>外注さんの報酬は、報告とLINEを突き合わせる</li><li>月別のグラフにすると、締めが分析になる</li><li>任せる前に決めておく3つ</li><li>まとめ</li></ol></div>
+  <div class="rsm-plans">
+    <a class="rsm-plan is-main" data-plan="monthly" href="/members/">
+      <span class="rsm-badge">いちばん人気</span>
+      <div class="rsm-plan-row"><span class="rsm-plan-name">月額プラン</span><span class="rsm-price">980円<small>/月</small></span></div>
+      <p class="rsm-plan-note">レンタルスペースの記事が、ぜんぶ読めます。新しい記事も毎週ふえます。</p>
+      <span class="rsm-cta">月額プランで続きを読む</span>
+    </a>
+    <div class="rsm-sub2">
+      <a class="rsm-plan" data-plan="yearly" href="/members/">
+        <div class="rsm-plan-row"><span class="rsm-plan-name">年額プラン</span><span class="rsm-price">9,800円<small>/年</small></span></div>
+        <p class="rsm-plan-note">2か月分おトク。ぜんぶ読めます。</p>
+        <span class="rsm-cta">年額で読む</span>
+      </a>
+      <a class="rsm-plan" data-plan="article" href="/members/">
+        <div class="rsm-plan-row"><span class="rsm-plan-name">この記事だけ</span><span class="rsm-price">300円</span></div>
+        <p class="rsm-plan-note">この1本だけ、ずっと読めます。</p>
+        <span class="rsm-cta">この記事を買う</span>
+      </a>
+    </div>
+  </div>
+  <p class="rsm-login">会員の方は <a data-rsm-login href="/members/">ログイン</a></p>
+  <p class="rsm-foot">月額・年額は自動で更新されます。解約はいつでも会員ページからできます。<br>お支払いはクレジットカード(Stripe)。<a href="/kyokasho/tokushoho.html#articles">特定商取引法にもとづく表記</a></p>
+</section>
+<!-- rsm-paywall end -->
 <p>▼もう1つの副業、AI社員だけのeBay輸出店の実録🐹</p>
 <div class="link-card-wrap"><a class="link-card" href="https://note.com/cham_ebay"><span class="lc-body"><span class="lc-title">チャム🐹 AI社員とebay無在庫の店長｜note</span><span class="lc-desc">ebay無在庫店の店長チャム🐹 社員はほぼAI、人間は梱包発送さんだけ。1ヶ月目+104,286円、2ヶ月目+131,283円。過去MAX200万に再挑戦。 中…</span><span class="lc-site">note.com</span></span><span class="lc-thumb"><img src="https://assets.st-note.com/production/uploads/images/303887425/76bdc39897e447dcf6e495f5de2e5a1a.png?fit=bounds&amp;format=jpeg&amp;height=1024&amp;quality=85&amp;width=1024" alt="" loading="lazy"></span></a></div>
 <p>▼ブログ(レンスペ×eBay、全記事まとめ)</p>
@@ -218,5 +175,7 @@
 </footer>
 <script src="../script.js"></script><script src="../track.js"></script>
 <script src="/assets/renspe-game-promo-v1.js" defer></script>
+<script src="/assets/members/config.js" defer></script>
+<script src="/assets/members/paywall.js" defer></script>
 </body>
 </html>

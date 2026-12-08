@@ -74,6 +74,8 @@
     function tag(a) {
         var href = a.getAttribute('href') || '';
         if (!/^https:\/\/buy\.stripe\.com\//.test(href)) return;
+        // 記事の会員の枠(rsm-paywall)のボタンは、client_reference_id に記事のslugを入れて使うので触らない(2026-12-08)
+        if (a.closest && a.closest('.rsm-paywall')) return;
         var u = href.replace(/([?&])client_reference_id=[^&#]*&?/, '$1').replace(/[?&]$/, '');
         a.setAttribute('href', u + (u.indexOf('?') < 0 ? '?' : '&') + 'client_reference_id=' + encodeURIComponent(refId()));
     }
