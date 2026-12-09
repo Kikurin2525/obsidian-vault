@@ -36,6 +36,41 @@
   .mp-spinner { text-align: center; padding: 30px 0; color: #8d6e63; }
   .mp-small { font-size: .82rem; color: #777; line-height: 1.8; }
   .mp-small a { color: #075bc8; }
+  /* 2026-12-10 大介さん「会員ページから」: 初めての人に申し込みの案内を先に。まとめページ・固定ポストと同じ世界観(写真+紺+オレンジ+黄) */
+  .mj { padding: 0; overflow: hidden; border-color: #e9dcc8; }
+  .mj-hero { position: relative; min-height: 190px; background: url(/assets/hub_roadmap/_pb/hero.webp) center 60%/cover; display: flex; align-items: flex-end; }
+  .mj-hero:after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(27,43,68,.05) 10%, rgba(27,43,68,.82) 100%); }
+  .mj-hero-in { position: relative; z-index: 1; padding: 18px 20px; color: #fff; }
+  .mj-tag { display: inline-block; background: #ff8a00; color: #fff; font-weight: 900; font-size: .78rem; border-radius: 999px; padding: 3px 12px; margin-bottom: 8px; }
+  .mj-hero h1 { font-size: clamp(1.25rem, 6vw, 1.5rem); line-height: 1.45; margin: 0; font-weight: 900; text-shadow: 0 2px 8px rgba(0,0,0,.35); }
+  .mj-hero h1 b { color: #ffd43b; }
+  .mj-body { padding: 18px 20px 20px; }
+  .mj-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 0 0 16px; }
+  .mj-stats div { background: #fff8ef; border: 1px solid #f6e2c8; border-radius: 12px; text-align: center; padding: 10px 4px; }
+  .mj-stats b { display: block; color: #1b2b44; font-size: clamp(.98rem, 4.6vw, 1.18rem); white-space: nowrap; font-weight: 900; line-height: 1.3; }
+  .mj-stats span { font-size: .74rem; color: #8d6e63; font-weight: 700; }
+  .mj-list { list-style: none; margin: 0 0 18px; padding: 0; display: grid; gap: 7px; }
+  .mj-list li { position: relative; padding-left: 28px; font-size: .94rem; line-height: 1.65; }
+  .mj-list li:before { content: "✓"; position: absolute; left: 0; top: 1px; width: 20px; height: 20px; border-radius: 50%; background: #2ec27e; color: #fff; font-size: .72rem; font-weight: 900; display: flex; align-items: center; justify-content: center; }
+  .mj-plans { display: grid; gap: 12px; }
+  .mj-plan { position: relative; display: block; text-decoration: none; color: #1b2b44; border: 2px solid #e8e0d4; border-radius: 14px; padding: 14px 16px 14px; background: #fff; transition: transform .15s, box-shadow .15s; }
+  .mj-plan:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(245,124,0,.15); }
+  .mj-plan.best { border-color: #ff8a00; background: linear-gradient(180deg, #fff6ea, #fff); }
+  .mj-badge { position: absolute; top: -11px; left: 14px; background: #ffd43b; color: #1b2b44; font-size: .74rem; font-weight: 900; border-radius: 999px; padding: 2px 10px; }
+  .mj-plan-row { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  .mj-plan-name { font-weight: 900; font-size: 1rem; }
+  .mj-price { font-family: Inter, 'Noto Sans JP', sans-serif; font-weight: 800; font-size: 1.45rem; color: #e65100; white-space: nowrap; }
+  .mj-price small { font-size: .8rem; color: #8d6e63; font-weight: 700; }
+  .mj-plan-note { font-size: .8rem; color: #6d5d52; margin-top: 2px; }
+  .mj-go { display: block; margin-top: 10px; text-align: center; background: #f57c00; color: #fff; border-radius: 999px; padding: 11px 12px; font-weight: 900; font-size: .95rem; }
+  .mj-plan:not(.best) .mj-go { background: #fff; color: #e65100; border: 2px solid #f57c00; padding: 9px 12px; }
+  .mj-terms { margin: 16px 0 0; border-top: 1px dashed #e6d6c0; padding-top: 12px; display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; font-size: .8rem; line-height: 1.65; color: #555; }
+  .mj-terms dt { color: #8d6e63; font-weight: 700; white-space: nowrap; }
+  .mj-terms dd { margin: 0; }
+  .mj-free { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 14px; background: #f3f7fc; border-radius: 12px; padding: 11px 14px; text-decoration: none; color: #1b2b44; font-size: .88rem; font-weight: 700; }
+  .mj-free span:last-child { color: #075bc8; white-space: nowrap; }
+  .mp-card.login h2 { font-size: 1rem; }
+  .mp-card.login p { font-size: .88rem; }
   [hidden] { display: none !important; }
 </style>
 </head>
@@ -45,28 +80,6 @@
 
   <!-- 決済のあと・メールのリンクのあと -->
   <div id="v-wait" class="mp-card" hidden><div class="mp-spinner" id="wait-text">お手続きを確かめています…</div></div>
-
-  <!-- ログイン -->
-  <div id="v-login" class="mp-card" hidden>
-    <h1>ログイン</h1>
-    <p>お申しこみのときのメールアドレスを入れると、ログイン用のリンクが届きます。パスワードはいりません。</p>
-    <form id="login-form">
-      <input class="mp-input" type="email" id="login-email" placeholder="you@example.com" autocomplete="email" required>
-      <button class="mp-btn" type="submit" id="login-btn">ログインのリンクを送る</button>
-    </form>
-    <div class="mp-msg" id="login-msg"></div>
-  </div>
-
-  <!-- まだ会員でない人へ -->
-  <div id="v-join" class="mp-card" hidden>
-    <h2>会員になると</h2>
-    <p>レンタルスペースの記事が、ぜんぶ読めます。物件の探し方、収支の計算、集客、運営まで。新しい記事も毎週ふえます。</p>
-    <div class="mp-stack">
-      <a class="mp-btn" id="join-monthly" href="#">月額プラン 980円/月</a>
-      <a class="mp-btn ghost" id="join-yearly" href="#">年額プラン 9,800円/年(2か月分おトク)</a>
-    </div>
-    <p class="mp-small" style="margin-top:12px">月額・年額は自動で更新されます。解約はいつでもこのページからできます。<a href="/kyokasho/tokushoho.html#articles">特定商取引法にもとづく表記</a></p>
-  </div>
 
   <!-- 会員の状態 -->
   <div id="v-me" class="mp-card" hidden>
@@ -83,6 +96,58 @@
     </div>
     <p class="mp-small" style="margin-top:12px">「お支払い・解約の手続き」は決済会社(Stripe)の画面が開きます。お申しこみのメールアドレスを入れると、確認のコードが届きます。<br><a href="#" id="logout">このブラウザからログアウト</a></p>
   </div>
+  <!-- まだ会員でない人へ(2026-12-10 いちばん上に) -->
+  <div id="v-join" class="mp-card mj" hidden>
+    <div class="mj-hero"><div class="mj-hero-in">
+      <span class="mj-tag">レンタルスペースの記事・会員</span>
+      <h1>23店舗のやり方が、<br><b>ぜんぶ読めます。</b></h1>
+    </div></div>
+    <div class="mj-body">
+      <div class="mj-stats">
+        <div><b>120本以上</b><span>会員限定の記事</span></div>
+        <div><b>毎週</b><span>新しい記事</span></div>
+        <div><b>23店舗</b><span>やってきたこと</span></div>
+      </div>
+      <ul class="mj-list">
+        <li>物件の探し方・内装・開業費の見積もり</li>
+        <li>価格の決め方・集客・ポータルの使い方</li>
+        <li>清掃・お客さま対応など、毎日の運営</li>
+        <li>月いくら残るか、実際の数字</li>
+      </ul>
+      <div class="mj-plans">
+        <a class="mj-plan best" id="join-yearly" href="#">
+          <span class="mj-badge">いちばんおトク(2か月分)</span>
+          <div class="mj-plan-row"><span class="mj-plan-name">年額プラン</span><span class="mj-price">9,800<small>円/年</small></span></div>
+          <div class="mj-plan-note">月あたり約817円</div>
+          <span class="mj-go">年額で読みはじめる</span>
+        </a>
+        <a class="mj-plan" id="join-monthly" href="#">
+          <div class="mj-plan-row"><span class="mj-plan-name">月額プラン</span><span class="mj-price">980<small>円/月</small></span></div>
+          <div class="mj-plan-note">まずは1か月から</div>
+          <span class="mj-go">月額で読みはじめる</span>
+        </a>
+      </div>
+      <dl class="mj-terms">
+        <dt>お支払い</dt><dd>クレジットカード。申しこんだ日に1回目、その後は毎月(年額は毎年)同じ日に自動で更新されます</dd>
+        <dt>解約</dt><dd>このページの「お支払い・解約の手続き」から、いつでもできます。解約しても、払った期間の最後の日まで読めます</dd>
+        <dt>返金</dt><dd>途中で解約しても、日割りの返金はありません</dd>
+      </dl>
+      <p class="mp-small" style="margin:10px 0 0"><a href="/kyokasho/tokushoho.html#articles">特定商取引法にもとづく表記</a></p>
+      <a class="mj-free" href="/rental-space/#free"><span>まずは無料の7本から読んでみる</span><span>読む →</span></a>
+    </div>
+  </div>
+
+  <!-- ログイン(会員の方) -->
+  <div id="v-login" class="mp-card login" hidden>
+    <h2>すでに会員の方はこちら</h2>
+    <p>お申しこみのときのメールアドレスを入れると、ログイン用のリンクが届きます。パスワードはいりません。</p>
+    <form id="login-form">
+      <input class="mp-input" type="email" id="login-email" placeholder="you@example.com" autocomplete="email" required>
+      <button class="mp-btn" type="submit" id="login-btn">ログインのリンクを送る</button>
+    </form>
+    <div class="mp-msg" id="login-msg"></div>
+  </div>
+
 </div>
 <script src="/assets/members/config.js"></script>
 <script>
